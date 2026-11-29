@@ -1,5 +1,1 @@
-  assistenza-forni-professionali-proporre-manutenzione-ristoranti-panifici: 200 https://images.pexels.com/photos/5953578/pexels-photo-5953578.jpeg?auto=compress&cs=tinysrgb&w=2000 image/jpeg
-OK assistenza-forni-professionali-proporre-manutenzione-ristoranti-panifici (1333, 2000)
-  magazzino-ricambi-furgoni-tenere-traccia-pezzi-strumenti-semplici: 200 https://images.unsplash.com/photo-1710129084868-9ff5127b7e6e?w=2000&q=85&fm=jpg image/jpeg
-OK magazzino-ricambi-furgoni-tenere-traccia-pezzi-strumenti-semplici (2000, 1333)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
