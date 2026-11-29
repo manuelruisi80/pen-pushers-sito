@@ -7,10 +7,8 @@
 ## Brand identity
 
 ## AI & automazioni
-- Magazzino ricambi e furgoni: come tenere traccia dei pezzi con strumenti semplici
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
-- Assistenza forni professionali: come proporre la manutenzione a ristoranti e panifici
 - Trattamento acqua per ristoranti e bar: come spiegare il servizio al cliente
 
 ## Crescita & vendite
@@ -135,3 +133,5 @@
 - AI per preparare schede tecniche e manuali d'uso: cosa controllare prima di pubblicarli [fatto 2026-11-27]
 - Video sul sito di un'azienda tecnica: quali girare e dove inserirli [fatto 2026-11-28]
 - Catering e mense: come costruire una lista di potenziali clienti nella propria provincia [fatto 2026-11-28]
+- Magazzino ricambi e furgoni: come tenere traccia dei pezzi con strumenti semplici [fatto 2026-11-29]
+- Assistenza forni professionali: come proporre la manutenzione a ristoranti e panifici [fatto 2026-11-29]

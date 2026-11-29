@@ -6,6 +6,30 @@
  "language": "it",
  "items": [
   {
+   "id": "https://pen-pushers.com/insights/magazzino-ricambi-furgoni-tenere-traccia-pezzi-strumenti-semplici.html",
+   "url": "https://pen-pushers.com/insights/magazzino-ricambi-furgoni-tenere-traccia-pezzi-strumenti-semplici.html",
+   "title": "Magazzino ricambi e furgoni: come tenere traccia dei pezzi con strumenti semplici",
+   "summary": "Come un'azienda di assistenza può sapere quali ricambi ha in sede e sui furgoni, con un foglio condiviso, un modulo da telefono e avvisi automatici.",
+   "image": "https://pen-pushers.com/insights/img/covers/magazzino-ricambi-furgoni-tenere-traccia-pezzi-strumenti-semplici.jpg",
+   "date_published": "2026-11-29",
+   "tags": [
+    "AI & automazioni"
+   ],
+   "_mins": 5
+  },
+  {
+   "id": "https://pen-pushers.com/insights/assistenza-forni-professionali-proporre-manutenzione-ristoranti-panifici.html",
+   "url": "https://pen-pushers.com/insights/assistenza-forni-professionali-proporre-manutenzione-ristoranti-panifici.html",
+   "title": "Assistenza forni professionali: come proporre la manutenzione a ristoranti e panifici",
+   "summary": "Come un tecnico di forni professionali può proporre la manutenzione programmata a ristoranti e panifici: tempi, linguaggio, controlli e scadenze.",
+   "image": "https://pen-pushers.com/insights/img/covers/assistenza-forni-professionali-proporre-manutenzione-ristoranti-panifici.jpg",
+   "date_published": "2026-11-29",
+   "tags": [
+    "Settori · Ho.Re.Ca. tecnico"
+   ],
+   "_mins": 6
+  },
+  {
    "id": "https://pen-pushers.com/insights/catering-mense-lista-potenziali-clienti-provincia.html",
    "url": "https://pen-pushers.com/insights/catering-mense-lista-potenziali-clienti-provincia.html",
    "title": "Catering e mense: come costruire la lista dei potenziali clienti nella tua provincia",
@@ -218,30 +242,6 @@
    "date_published": "2026-11-20",
    "tags": [
     "Lead generation B2B"
-   ],
-   "_mins": 6
-  },
-  {
-   "id": "https://pen-pushers.com/insights/ai-riassumere-capitolati-bandi-cosa-controllare.html",
-   "url": "https://pen-pushers.com/insights/ai-riassumere-capitolati-bandi-cosa-controllare.html",
-   "title": "AI per riassumere capitolati e bandi: come usarla e cosa controllare sempre",
-   "summary": "Come usare l'AI per leggere capitolati e bandi di gara più in fretta: cosa chiederle, come verificare le risposte e quali dati non caricare.",
-   "image": "https://pen-pushers.com/insights/img/covers/ai-riassumere-capitolati-bandi-cosa-controllare.jpg",
-   "date_published": "2026-11-19",
-   "tags": [
-    "AI & automazioni"
-   ],
-   "_mins": 6
-  },
-  {
-   "id": "https://pen-pushers.com/insights/fotografie-aziendali-professionali-shooting-in-sede.html",
-   "url": "https://pen-pushers.com/insights/fotografie-aziendali-professionali-shooting-in-sede.html",
-   "title": "Fotografie aziendali professionali: come organizzare uno shooting in sede",
-   "summary": "Come organizzare uno shooting in azienda: lista degli scatti, persone e consensi, luoghi da sistemare e uso delle foto su sito, social e preventivi.",
-   "image": "https://pen-pushers.com/insights/img/covers/fotografie-aziendali-professionali-shooting-in-sede.jpg",
-   "date_published": "2026-11-19",
-   "tags": [
-    "Brand identity"
    ],
    "_mins": 6
   }
