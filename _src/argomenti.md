@@ -1,18 +1,31 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
+- Studi di architettura e interior designer: come farsi coinvolgere nei progetti di locali
+- Distributori di attrezzature Ho.Re.Ca.: come proporsi come centro assistenza autorizzato
+- Liste di hotel per categoria e zona: come costruirle e da chi partire
 
 ## Siti web & SEO
+- Pagina "Certificazioni e abilitazioni": come presentarle sul sito senza annoiare
+- Ricerche "vicino a me": cosa serve a un'azienda tecnica per comparire
+- Sito aziendale vecchio: rifarlo o aggiornarlo? Come decidere
 
 ## Brand identity
+- Preventivi, rapportini e fatture con la stessa immagine: da dove partire
+- Logo sui mezzi, sulle divise e sul sito: come renderlo leggibile ovunque
 
 ## AI & automazioni
+- Prenotazione degli interventi online: quando conviene a un'azienda di assistenza
+- AI per trascrivere e smistare le richieste telefoniche di assistenza
+- Avviso automatico al cliente quando il tecnico è in arrivo: come impostarlo
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
-- Trattamento acqua per ristoranti e bar: come spiegare il servizio al cliente
+- Fabbricatori di ghiaccio: come proporre pulizia e manutenzione a bar e hotel
+- Impianti frigoriferi per macellerie e gastronomie: come trovare nuovi clienti
 
 ## Crescita & vendite
-- Acconti e stati di avanzamento: come chiederli senza perdere il cliente
+- Aumentare i prezzi ai clienti storici: come comunicarlo
+- Garanzia e post-vendita: come trasformarli in contratti di assistenza
 - Contratto di manutenzione in scadenza: come proporre il rinnovo con un mese di anticipo
 - Visita commerciale dal cliente: come prepararla in 30 minuti
 
@@ -135,3 +148,5 @@
 - Catering e mense: come costruire una lista di potenziali clienti nella propria provincia [fatto 2026-11-28]
 - Magazzino ricambi e furgoni: come tenere traccia dei pezzi con strumenti semplici [fatto 2026-11-29]
 - Assistenza forni professionali: come proporre la manutenzione a ristoranti e panifici [fatto 2026-11-29]
+- Acconti e stati di avanzamento: come chiederli senza perdere il cliente [fatto 2026-11-30]
+- Trattamento acqua per ristoranti e bar: come spiegare il servizio al cliente [fatto 2026-11-30]
