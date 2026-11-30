@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  acconti-stati-avanzamento-come-chiederli-senza-perdere-cliente: 200 https://images.unsplash.com/photo-1713593930871-e21d7f9ef4a1?w=2000&q=85&fm=jpg image/jpeg
+OK acconti-stati-avanzamento-come-chiederli-senza-perdere-cliente (1267, 2000)
+  trattamento-acqua-ristoranti-bar-come-spiegare-servizio-cliente: 200 https://images.unsplash.com/photo-1595080574278-f417898ac6dc?w=2000&q=85&fm=jpg image/jpeg
+OK trattamento-acqua-ristoranti-bar-come-spiegare-servizio-cliente (2000, 1333)
+foto scaricate: 2, errori: 0
