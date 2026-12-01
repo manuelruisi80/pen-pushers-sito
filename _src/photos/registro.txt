@@ -1,5 +1,1 @@
-  pagina-certificazioni-abilitazioni-sito-azienda-tecnica: 200 https://images.unsplash.com/photo-1700727448575-6f1680cd7d75?w=2000&q=85&fm=jpg image/jpeg
-OK pagina-certificazioni-abilitazioni-sito-azienda-tecnica (2000, 1125)
-  studi-architettura-interior-designer-progetti-locali-partner-tecnico: 200 https://images.unsplash.com/photo-1608303588026-884930af2559?w=2000&q=85&fm=jpg image/jpeg
-OK studi-architettura-interior-designer-progetti-locali-partner-tecnico (1387, 2000)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
