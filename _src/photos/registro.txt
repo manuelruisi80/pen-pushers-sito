@@ -1,5 +1,1 @@
-  fabbricatori-ghiaccio-proporre-pulizia-manutenzione-bar-hotel: 200 https://images.unsplash.com/photo-1654146218080-40d0ec9cce46?w=2000&q=85&fm=jpg image/jpeg
-OK fabbricatori-ghiaccio-proporre-pulizia-manutenzione-bar-hotel (2000, 1561)
-  prenotazione-interventi-online-quando-conviene-azienda-assistenza: 200 https://images.unsplash.com/photo-1642359085898-d9fde39507c9?w=2000&q=85&fm=jpg image/jpeg
-OK prenotazione-interventi-online-quando-conviene-azienda-assistenza (1333, 2000)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
