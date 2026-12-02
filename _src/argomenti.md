@@ -13,12 +13,10 @@
 - Logo sui mezzi, sulle divise e sul sito: come renderlo leggibile ovunque
 
 ## AI & automazioni
-- Prenotazione degli interventi online: quando conviene a un'azienda di assistenza
 - AI per trascrivere e smistare le richieste telefoniche di assistenza
 - Avviso automatico al cliente quando il tecnico è in arrivo: come impostarlo
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
-- Fabbricatori di ghiaccio: come proporre pulizia e manutenzione a bar e hotel
 - Impianti frigoriferi per macellerie e gastronomie: come trovare nuovi clienti
 
 ## Crescita & vendite
@@ -150,3 +148,5 @@
 - Trattamento acqua per ristoranti e bar: come spiegare il servizio al cliente [fatto 2026-11-30]
 - Studi di architettura e interior designer: come farsi coinvolgere nei progetti di locali [fatto 2026-12-01]
 - Pagina "Certificazioni e abilitazioni": come presentarle sul sito senza annoiare [fatto 2026-12-01]
+- Prenotazione degli interventi online: quando conviene a un'azienda di assistenza [fatto 2026-12-02]
+- Fabbricatori di ghiaccio: come proporre pulizia e manutenzione a bar e hotel [fatto 2026-12-02]
