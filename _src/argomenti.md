@@ -1,11 +1,9 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
-- Distributori di attrezzature Ho.Re.Ca.: come proporsi come centro assistenza autorizzato
 - Liste di hotel per categoria e zona: come costruirle e da chi partire
 
 ## Siti web & SEO
-- Ricerche "vicino a me": cosa serve a un'azienda tecnica per comparire
 - Sito aziendale vecchio: rifarlo o aggiornarlo? Come decidere
 
 ## Brand identity
@@ -150,3 +148,5 @@
 - Pagina "Certificazioni e abilitazioni": come presentarle sul sito senza annoiare [fatto 2026-12-01]
 - Prenotazione degli interventi online: quando conviene a un'azienda di assistenza [fatto 2026-12-02]
 - Fabbricatori di ghiaccio: come proporre pulizia e manutenzione a bar e hotel [fatto 2026-12-02]
+- Distributori di attrezzature Ho.Re.Ca.: come proporsi come centro assistenza autorizzato [fatto 2026-12-05]
+- Ricerche "vicino a me": cosa serve a un'azienda tecnica per comparire [fatto 2026-12-05]
