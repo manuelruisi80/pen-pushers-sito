@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  distributori-attrezzature-horeca-diventare-centro-assistenza-autorizzato: 200 https://images.unsplash.com/photo-1477333183135-292dd5b3910f?w=2000&q=85&fm=jpg image/jpeg
+OK distributori-attrezzature-horeca-diventare-centro-assistenza-autorizzato (2000, 1336)
+  ricerche-vicino-a-me-azienda-tecnica-comparire-google: 200 https://images.unsplash.com/photo-1529775768124-fb874e73ac7e?w=2000&q=85&fm=jpg image/jpeg
+OK ricerche-vicino-a-me-azienda-tecnica-comparire-google (2000, 1333)
+foto scaricate: 2, errori: 0
