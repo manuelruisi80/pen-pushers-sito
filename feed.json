@@ -6,6 +6,30 @@
  "language": "it",
  "items": [
   {
+   "id": "https://pen-pushers.com/insights/ai-trascrivere-smistare-richieste-telefoniche-assistenza.html",
+   "url": "https://pen-pushers.com/insights/ai-trascrivere-smistare-richieste-telefoniche-assistenza.html",
+   "title": "AI per trascrivere e smistare le richieste telefoniche di assistenza",
+   "summary": "Come usare l'AI per trasformare i messaggi in segreteria in richieste scritte, smistate tra guasti, preventivi e amministrazione, con controllo umano.",
+   "image": "https://pen-pushers.com/insights/img/covers/ai-trascrivere-smistare-richieste-telefoniche-assistenza.jpg",
+   "date_published": "2026-12-06",
+   "tags": [
+    "AI & automazioni"
+   ],
+   "_mins": 6
+  },
+  {
+   "id": "https://pen-pushers.com/insights/versioni-logo-orizzontale-verticale-pittogramma-leggibile-ovunque.html",
+   "url": "https://pen-pushers.com/insights/versioni-logo-orizzontale-verticale-pittogramma-leggibile-ovunque.html",
+   "title": "Versioni del logo: come renderlo leggibile su sito, furgoni e divise",
+   "summary": "Orizzontale, verticale, solo simbolo, a un colore: quali versioni del logo servono a un'azienda tecnica e come prepararle per sito, mezzi e divise.",
+   "image": "https://pen-pushers.com/insights/img/covers/versioni-logo-orizzontale-verticale-pittogramma-leggibile-ovunque.jpg",
+   "date_published": "2026-12-06",
+   "tags": [
+    "Brand identity"
+   ],
+   "_mins": 6
+  },
+  {
    "id": "https://pen-pushers.com/insights/ricerche-vicino-a-me-azienda-tecnica-comparire-google.html",
    "url": "https://pen-pushers.com/insights/ricerche-vicino-a-me-azienda-tecnica-comparire-google.html",
    "title": "Ricerche \"vicino a me\": cosa serve a un'azienda tecnica per comparire su Google",
@@ -220,30 +244,6 @@
     "Brand identity"
    ],
    "_mins": 5
-  },
-  {
-   "id": "https://pen-pushers.com/insights/pagina-marchi-trattati-rivenditori-tecnici-senza-copiare-schede.html",
-   "url": "https://pen-pushers.com/insights/pagina-marchi-trattati-rivenditori-tecnici-senza-copiare-schede.html",
-   "title": "Pagina \"Marchi trattati\": come scriverla senza copiare le schede dei produttori",
-   "summary": "Come scrivere la pagina dei marchi trattati di un rivenditore tecnico: cosa dire per ogni marchio, cosa evitare e i limiti legali sui marchi altrui.",
-   "image": "https://pen-pushers.com/insights/img/covers/pagina-marchi-trattati-rivenditori-tecnici-senza-copiare-schede.jpg",
-   "date_published": "2026-11-24",
-   "tags": [
-    "Siti web & SEO"
-   ],
-   "_mins": 6
-  },
-  {
-   "id": "https://pen-pushers.com/insights/refrigerazione-industriale-lista-supermercati-magazzini-da-contattare.html",
-   "url": "https://pen-pushers.com/insights/refrigerazione-industriale-lista-supermercati-magazzini-da-contattare.html",
-   "title": "Refrigerazione industriale: la lista di supermercati e magazzini da contattare",
-   "summary": "Come un'azienda di refrigerazione costruisce la lista di supermercati e magazzini frigoriferi da contattare: codici ATECO, schede e motivo per chiamare.",
-   "image": "https://pen-pushers.com/insights/img/covers/refrigerazione-industriale-lista-supermercati-magazzini-da-contattare.jpg",
-   "date_published": "2026-11-24",
-   "tags": [
-    "Lead generation B2B"
-   ],
-   "_mins": 6
   }
  ]
 }

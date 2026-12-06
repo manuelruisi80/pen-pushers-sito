@@ -8,10 +8,8 @@
 
 ## Brand identity
 - Preventivi, rapportini e fatture con la stessa immagine: da dove partire
-- Logo sui mezzi, sulle divise e sul sito: come renderlo leggibile ovunque
 
 ## AI & automazioni
-- AI per trascrivere e smistare le richieste telefoniche di assistenza
 - Avviso automatico al cliente quando il tecnico è in arrivo: come impostarlo
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
@@ -150,3 +148,5 @@
 - Fabbricatori di ghiaccio: come proporre pulizia e manutenzione a bar e hotel [fatto 2026-12-02]
 - Distributori di attrezzature Ho.Re.Ca.: come proporsi come centro assistenza autorizzato [fatto 2026-12-05]
 - Ricerche "vicino a me": cosa serve a un'azienda tecnica per comparire [fatto 2026-12-05]
+- Logo sui mezzi, sulle divise e sul sito: come renderlo leggibile ovunque [fatto 2026-12-06]
+- AI per trascrivere e smistare le richieste telefoniche di assistenza [fatto 2026-12-06]
