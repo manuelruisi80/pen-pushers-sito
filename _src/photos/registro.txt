@@ -1,5 +1,1 @@
-  ai-trascrivere-smistare-richieste-telefoniche-assistenza: 200 https://images.unsplash.com/photo-1713947505562-299114c58523?w=2000&q=85&fm=jpg image/jpeg
-OK ai-trascrivere-smistare-richieste-telefoniche-assistenza (2000, 1125)
-  versioni-logo-orizzontale-verticale-pittogramma-leggibile-ovunque: 200 https://images.unsplash.com/photo-1748326650737-33500fdfda30?w=2000&q=85&fm=jpg image/jpeg
-OK versioni-logo-orizzontale-verticale-pittogramma-leggibile-ovunque (1333, 2000)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
