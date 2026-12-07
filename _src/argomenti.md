@@ -1,10 +1,8 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
-- Liste di hotel per categoria e zona: come costruirle e da chi partire
 
 ## Siti web & SEO
-- Sito aziendale vecchio: rifarlo o aggiornarlo? Come decidere
 
 ## Brand identity
 - Preventivi, rapportini e fatture con la stessa immagine: da dove partire
@@ -150,3 +148,5 @@
 - Ricerche "vicino a me": cosa serve a un'azienda tecnica per comparire [fatto 2026-12-05]
 - Logo sui mezzi, sulle divise e sul sito: come renderlo leggibile ovunque [fatto 2026-12-06]
 - AI per trascrivere e smistare le richieste telefoniche di assistenza [fatto 2026-12-06]
+- Liste di hotel per categoria e zona: come costruirle e da chi partire [fatto 2026-12-07]
+- Sito aziendale vecchio: rifarlo o aggiornarlo? Come decidere [fatto 2026-12-07]
