@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  liste-hotel-per-categoria-e-zona-come-costruirle: 200 https://images.unsplash.com/photo-1759038085950-1234ca8f5fed?w=2000&q=85&fm=jpg image/jpeg
+OK liste-hotel-per-categoria-e-zona-come-costruirle (2000, 1500)
+  sito-aziendale-vecchio-rifarlo-o-aggiornarlo-come-decidere: 200 https://images.unsplash.com/photo-1522542550221-31fd19575a2d?w=2000&q=85&fm=jpg image/jpeg
+OK sito-aziendale-vecchio-rifarlo-o-aggiornarlo-come-decidere (2000, 1333)
+foto scaricate: 2, errori: 0
