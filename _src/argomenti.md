@@ -5,10 +5,8 @@
 ## Siti web & SEO
 
 ## Brand identity
-- Preventivi, rapportini e fatture con la stessa immagine: da dove partire
 
 ## AI & automazioni
-- Avviso automatico al cliente quando il tecnico è in arrivo: come impostarlo
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
 - Impianti frigoriferi per macellerie e gastronomie: come trovare nuovi clienti
@@ -150,3 +148,5 @@
 - AI per trascrivere e smistare le richieste telefoniche di assistenza [fatto 2026-12-06]
 - Liste di hotel per categoria e zona: come costruirle e da chi partire [fatto 2026-12-07]
 - Sito aziendale vecchio: rifarlo o aggiornarlo? Come decidere [fatto 2026-12-07]
+- Preventivi, rapportini e fatture con la stessa immagine: da dove partire [fatto 2026-12-08]
+- Avviso automatico al cliente quando il tecnico è in arrivo: come impostarlo [fatto 2026-12-08]

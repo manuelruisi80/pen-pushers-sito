@@ -6,6 +6,30 @@
  "language": "it",
  "items": [
   {
+   "id": "https://pen-pushers.com/insights/avviso-automatico-cliente-tecnico-in-arrivo.html",
+   "url": "https://pen-pushers.com/insights/avviso-automatico-cliente-tecnico-in-arrivo.html",
+   "title": "Avviso automatico al cliente quando il tecnico è in arrivo: come impostarlo",
+   "summary": "Come avvisare in automatico il cliente quando il tecnico parte: quali messaggi, quale canale, quale segnale usare e cosa sapere su GPS e privacy.",
+   "image": "https://pen-pushers.com/insights/img/covers/avviso-automatico-cliente-tecnico-in-arrivo.jpg",
+   "date_published": "2026-12-08",
+   "tags": [
+    "AI & automazioni"
+   ],
+   "_mins": 5
+  },
+  {
+   "id": "https://pen-pushers.com/insights/preventivi-rapportini-fatture-stessa-immagine-coordinata.html",
+   "url": "https://pen-pushers.com/insights/preventivi-rapportini-fatture-stessa-immagine-coordinata.html",
+   "title": "Preventivi, rapportini e fatture con la stessa immagine: da dove partire",
+   "summary": "Come dare la stessa immagine a preventivi, rapportini e fatture: inventario, kit base, priorità e cosa si può personalizzare nella fattura elettronica.",
+   "image": "https://pen-pushers.com/insights/img/covers/preventivi-rapportini-fatture-stessa-immagine-coordinata.jpg",
+   "date_published": "2026-12-08",
+   "tags": [
+    "Brand identity"
+   ],
+   "_mins": 5
+  },
+  {
    "id": "https://pen-pushers.com/insights/sito-aziendale-vecchio-rifarlo-o-aggiornarlo-come-decidere.html",
    "url": "https://pen-pushers.com/insights/sito-aziendale-vecchio-rifarlo-o-aggiornarlo-come-decidere.html",
    "title": "Sito aziendale vecchio: rifarlo o aggiornarlo? 5 controlli per decidere",
@@ -220,30 +244,6 @@
     "Brand identity"
    ],
    "_mins": 5
-  },
-  {
-   "id": "https://pen-pushers.com/insights/sito-multilingua-aziende-tecniche-quando-serve-come-organizzarlo.html",
-   "url": "https://pen-pushers.com/insights/sito-multilingua-aziende-tecniche-quando-serve-come-organizzarlo.html",
-   "title": "Sito in più lingue per aziende tecniche: quando serve davvero e come organizzarlo",
-   "summary": "Quando un'azienda tecnica ha bisogno del sito in più lingue e come organizzarlo: URL per lingua, hreflang, selettore e traduzioni da rivedere.",
-   "image": "https://pen-pushers.com/insights/img/covers/sito-multilingua-aziende-tecniche-quando-serve-come-organizzarlo.jpg",
-   "date_published": "2026-11-26",
-   "tags": [
-    "Siti web & SEO"
-   ],
-   "_mins": 7
-  },
-  {
-   "id": "https://pen-pushers.com/insights/ristoranti-centri-commerciali-intercettare-progetti-in-anticipo.html",
-   "url": "https://pen-pushers.com/insights/ristoranti-centri-commerciali-intercettare-progetti-in-anticipo.html",
-   "title": "Ristoranti nei centri commerciali: come intercettare i progetti prima dell'apertura",
-   "summary": "Come un'azienda di cucine e impianti intercetta in anticipo i ristoranti che aprono nei centri commerciali: segnali, interlocutori e primo contatto.",
-   "image": "https://pen-pushers.com/insights/img/covers/ristoranti-centri-commerciali-intercettare-progetti-in-anticipo.jpg",
-   "date_published": "2026-11-26",
-   "tags": [
-    "Lead generation B2B"
-   ],
-   "_mins": 6
   }
  ]
 }
