@@ -1,5 +1,1 @@
-  avviso-automatico-cliente-tecnico-in-arrivo: 200 https://images.unsplash.com/photo-1730602943005-ab9af3634cbd?w=2000&q=85&fm=jpg image/jpeg
-OK avviso-automatico-cliente-tecnico-in-arrivo (1333, 2000)
-  preventivi-rapportini-fatture-stessa-immagine-coordinata: 200 https://images.unsplash.com/photo-1771758249853-415175dc29b9?w=2000&q=85&fm=jpg image/jpeg
-OK preventivi-rapportini-fatture-stessa-immagine-coordinata (2000, 1330)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
