@@ -1,5 +1,1 @@
-  aumentare-prezzi-clienti-storici-come-comunicarlo: 200 https://images.unsplash.com/photo-1758519289366-b90c073df4a7?w=2000&q=85&fm=jpg image/jpeg
-OK aumentare-prezzi-clienti-storici-come-comunicarlo (2000, 1125)
-  impianti-frigoriferi-macellerie-gastronomie-come-trovare-clienti: 200 https://images.unsplash.com/photo-1784807739590-ddb4704d30dc?w=2000&q=85&fm=jpg image/jpeg
-OK impianti-frigoriferi-macellerie-gastronomie-come-trovare-clienti (2000, 1501)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
