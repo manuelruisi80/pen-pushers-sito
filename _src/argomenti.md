@@ -1,18 +1,31 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
+- Pasticcerie e gelaterie artigianali: come proporsi per laboratori e vetrine refrigerate
+- Strutture sanitarie private e RSA: come raggiungere l'ufficio tecnico
+- Panifici industriali e piccoli pastifici: come costruire una lista di prospect per manutenzione
 
 ## Siti web & SEO
+- Pagina "Preventivo gratuito": cosa promettere e cosa scrivere davvero
+- Google Business Profile: come scegliere la categoria principale e quelle secondarie
+- Sito di un'azienda tecnica: come misurare le richieste che arrivano davvero
 
 ## Brand identity
+- Presentazione dei tecnici sul sito: foto e schede che creano fiducia
+- Packaging e etichette per ricambi e kit: quando l'immagine aiuta il post-vendita
+- Insegna e vetrofanie della sede: cosa deve leggere chi passa
 
 ## AI & automazioni
+- Questionario di soddisfazione automatico dopo ogni intervento
+- AI per preparare il riepilogo mensile dei contratti in scadenza
+- Calendario squadre condiviso: come sostituire lavagna e telefonate
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
-- Impianti frigoriferi per macellerie e gastronomie: come trovare nuovi clienti
 
 ## Crescita & vendite
-- Aumentare i prezzi ai clienti storici: come comunicarlo
+- Vendere il contratto di manutenzione insieme all'installazione: come proporlo
+- Clienti che pagano in ritardo: come decidere se continuare a lavorare con loro
+- Upselling per aziende di assistenza: cosa proporre durante l'intervento senza forzare
 - Garanzia e post-vendita: come trasformarli in contratti di assistenza
 - Contratto di manutenzione in scadenza: come proporre il rinnovo con un mese di anticipo
 - Visita commerciale dal cliente: come prepararla in 30 minuti
@@ -150,3 +163,5 @@
 - Sito aziendale vecchio: rifarlo o aggiornarlo? Come decidere [fatto 2026-12-07]
 - Preventivi, rapportini e fatture con la stessa immagine: da dove partire [fatto 2026-12-08]
 - Avviso automatico al cliente quando il tecnico è in arrivo: come impostarlo [fatto 2026-12-08]
+- Impianti frigoriferi per macellerie e gastronomie: come trovare nuovi clienti [fatto 2026-12-09]
+- Aumentare i prezzi ai clienti storici: come comunicarlo [fatto 2026-12-09]
