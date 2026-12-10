@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  pagina-preventivo-gratuito-cosa-promettere-cosa-scrivere: 200 https://images.unsplash.com/photo-1735825764485-93a381fd5779?w=2000&q=85&fm=jpg image/jpeg
+OK pagina-preventivo-gratuito-cosa-promettere-cosa-scrivere (2000, 1333)
+  pasticcerie-gelaterie-artigianali-come-proporsi-laboratori-vetrine-refrigerate: 200 https://images.unsplash.com/photo-1765478006783-2df9698dfef6?w=2000&q=85&fm=jpg image/jpeg
+OK pasticcerie-gelaterie-artigianali-come-proporsi-laboratori-vetrine-refrigerate (2000, 1333)
+foto scaricate: 2, errori: 0
