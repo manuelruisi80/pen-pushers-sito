@@ -1,12 +1,10 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
-- Pasticcerie e gelaterie artigianali: come proporsi per laboratori e vetrine refrigerate
 - Strutture sanitarie private e RSA: come raggiungere l'ufficio tecnico
 - Panifici industriali e piccoli pastifici: come costruire una lista di prospect per manutenzione
 
 ## Siti web & SEO
-- Pagina "Preventivo gratuito": cosa promettere e cosa scrivere davvero
 - Google Business Profile: come scegliere la categoria principale e quelle secondarie
 - Sito di un'azienda tecnica: come misurare le richieste che arrivano davvero
 
@@ -165,3 +163,5 @@
 - Avviso automatico al cliente quando il tecnico è in arrivo: come impostarlo [fatto 2026-12-08]
 - Impianti frigoriferi per macellerie e gastronomie: come trovare nuovi clienti [fatto 2026-12-09]
 - Aumentare i prezzi ai clienti storici: come comunicarlo [fatto 2026-12-09]
+- Pasticcerie e gelaterie artigianali: come proporsi per laboratori e vetrine refrigerate [fatto 2026-12-10]
+- Pagina "Preventivo gratuito": cosa promettere e cosa scrivere davvero [fatto 2026-12-10]
