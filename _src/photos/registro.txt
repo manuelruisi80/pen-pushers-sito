@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  presentazione-tecnici-sito-foto-schede-fiducia: 200 https://images.unsplash.com/photo-1748002757537-00ab5114135b?w=2000&q=85&fm=jpg image/jpeg
+OK presentazione-tecnici-sito-foto-schede-fiducia (2000, 1333)
+  questionario-soddisfazione-automatico-dopo-intervento: 200 https://images.unsplash.com/photo-1754039985017-92baef8ae63b?w=2000&q=85&fm=jpg image/jpeg
+OK questionario-soddisfazione-automatico-dopo-intervento (2000, 1183)
+foto scaricate: 2, errori: 0
