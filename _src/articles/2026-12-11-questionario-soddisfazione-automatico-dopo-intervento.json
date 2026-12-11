@@ -1,0 +1,56 @@
+{
+ "slug": "questionario-soddisfazione-automatico-dopo-intervento",
+ "date": "2026-12-11",
+ "time": "09:30",
+ "cat": "AI & automazioni",
+ "title": "Questionario di soddisfazione automatico dopo ogni intervento: come impostarlo",
+ "seo_title": "Questionario soddisfazione dopo l'intervento | Pen-Pushers Publishing",
+ "desc": "Come inviare in automatico un questionario dopo ogni intervento tecnico: 3 domande, allarmi per i voti bassi, recensioni corrette e report mensile.",
+ "lead": "Molte aziende di assistenza scoprono che un cliente era scontento solo quando non rinnova il contratto. Un breve questionario inviato in automatico dopo ogni intervento fa emergere i problemi in tempo: ecco come impostarlo senza infastidire nessuno.",
+ "motif": "network",
+ "ig_hook": "Il cliente scontento non te lo dice",
+ "ig_caption": "Il cliente scontento spesso non si lamenta. Semplicemente, al rinnovo non ti richiama.\n\nCome impostare un questionario automatico dopo ogni intervento:\n• 3 domande, meno di un minuto per rispondere\n• invio poche ore dopo la chiusura del rapportino\n• allarme immediato se il voto è basso o il problema non è risolto\n• telefonata al cliente entro un giorno lavorativo\n• invito alla recensione Google uguale per tutti, mai solo ai contenti\n• un report mensile con pochi numeri e decisioni concrete\n\nArticolo completo su pen-pushers.com/insights (link in bio)\n\n#automazioni #intelligenzaartificiale #customerservice #assistenzatecnica #soddisfazionecliente #PMI #aziendetecniche #digitalizzazione #PenPushersPublishing",
+ "cta_title": "Vuoi sapere subito quando un cliente non è soddisfatto?",
+ "cta_text": "Con Innovation e 404brain colleghiamo rapportini, questionari, avvisi e report in un unico flusso automatico, partendo dagli strumenti che usi già. Su preventivo.",
+ "body_html": "<h2>Il problema: scopri che un cliente era scontento quando non chiama più</h2>\n<p>Un'azienda di climatizzazione fa quaranta interventi a settimana. Il tecnico chiude il rapportino, il cliente firma, tutti vanno avanti. Poi, al momento del rinnovo del contratto, un hotel non risponde più. Solo dopo si scopre che a giugno il tecnico era arrivato con due ore di ritardo senza avvisare e che il problema si era ripresentato una settimana dopo.</p>\n<p>Nessuno lo sapeva, perché nessuno l'aveva chiesto. Un questionario di soddisfazione inviato in automatico dopo ogni intervento serve proprio a questo: far emergere i problemi <strong>quando sei ancora in tempo per rimediare</strong>, non quando il cliente è già passato a un altro fornitore.</p>\n\n<h2>Perché di solito non funziona</h2>\n<ul>\n<li><strong>Troppe domande.</strong> Venti domande su una scala da 1 a 10 dopo una riparazione di mezz'ora: nessuno risponde.</li>\n<li><strong>Arriva troppo tardi.</strong> Un questionario inviato un mese dopo parla di un intervento che il cliente non ricorda più.</li>\n<li><strong>Nessuno legge le risposte.</strong> Finiscono in una casella email o in un foglio che nessuno apre.</li>\n<li><strong>Nessuna risposta al cliente.</strong> Chi segnala un problema e non riceve nemmeno una telefonata si convince che non serviva scrivere.</li>\n<li><strong>Usato solo per raccogliere recensioni.</strong> Mandare il link a Google solo a chi ha dato un voto alto è una pratica che le regole di Google vietano espressamente (vedi più sotto).</li>\n</ul>\n\n<h2>Il metodo in 5 passi</h2>\n<h3>1. Tre domande, non di più</h3>\n<p>Il questionario deve richiedere meno di un minuto. Una struttura che funziona per le aziende di assistenza:</p>\n<ol>\n<li><strong>Quanto sei soddisfatto dell'intervento?</strong> Scala da 1 a 5, con le faccine o le stelle.</li>\n<li><strong>Il problema è stato risolto?</strong> Sì / In parte / No.</li>\n<li><strong>Vuoi dirci qualcosa?</strong> Campo libero, facoltativo.</li>\n</ol>\n<p>Se vuoi un dato in più, aggiungi una sola domanda specifica per il tuo settore: \"Il tecnico è arrivato nella fascia oraria concordata?\" oppure \"Ti ha spiegato cosa ha fatto e cosa controllare?\". Il nome del cliente, la data e il tecnico non vanno chiesti: li inserisce il sistema.</p>\n\n<h3>2. Collega l'invio alla chiusura dell'intervento</h3>\n<p>Il momento giusto è poche ore dopo la fine del lavoro, quando il cliente ha visto il risultato ma lo ricorda ancora bene. L'automazione è semplice: quando il tecnico chiude il rapportino (sul gestionale o con i <a href=\"/insights/rapportini-intervento-digitali-dalla-carta-al-telefono.html\">rapportini digitali dal telefono</a>), parte un'email o un messaggio con il link al questionario. Il link contiene già il codice dell'intervento, così ogni risposta si collega al cliente, alla data e al tecnico giusti.</p>\n<p>Gli strumenti possono essere quelli che usi già: un modulo online che salva le risposte in un foglio di calcolo, il CRM, il gestionale degli interventi. Non serve un software dedicato per partire.</p>\n\n<h3>3. Gli allarmi: chi risponde male va richiamato</h3>\n<p>È il passo che fa la differenza. Imposta una regola: se il voto è 1 o 2, oppure se alla domanda \"Il problema è stato risolto?\" la risposta è \"No\", parte subito un avviso al responsabile tecnico, con i dati dell'intervento. Entro un giorno lavorativo qualcuno chiama il cliente. Non per giustificarsi: per capire e, se serve, tornare.</p>\n<p>Qui l'intelligenza artificiale può dare una mano concreta: può leggere i commenti liberi e smistarli per argomento (ritardo, problema non risolto, pulizia, comunicazione, prezzo), oppure riassumere in poche righe le risposte del mese. Le decisioni, però, restano a una persona.</p>\n\n<h3>4. Le recensioni: chiedile a tutti, non solo ai contenti</h3>\n<p>È forte la tentazione di mostrare il link per la recensione su Google solo a chi ha dato 5 stelle. Le norme di Google sui contenuti di Maps vietano alle attività di scoraggiare le recensioni negative o di sollecitare in modo selettivo quelle positive, e vietano anche di offrire sconti o vantaggi in cambio di una recensione. La strada corretta è separare le due cose: il questionario serve a te per migliorare; l'invito a lasciare una recensione, se lo inserisci, va mostrato allo stesso modo a tutti. Ne parliamo più a fondo nella guida su <a href=\"/insights/recensioni-google-come-chiederle-rispondere.html\">come chiedere le recensioni e come rispondere</a>.</p>\n\n<h3>5. Un report mensile che qualcuno legge davvero</h3>\n<p>Una volta al mese, un riepilogo automatico con pochi numeri: quanti questionari inviati, quante risposte, voto medio, quanti problemi non risolti e come sono stati gestiti. Meglio ancora se diviso per tipo di intervento o per squadra, da usare per migliorare il lavoro e non per mettere sotto accusa le persone. Da lì nascono decisioni concrete: un ricambio da tenere sempre sul furgone, un messaggio di avviso prima dell'arrivo, una procedura da spiegare meglio.</p>\n\n<div class=\"box\"><span class=\"mono\">Checklist per partire</span>\n<ul>\n<li>Massimo 3–4 domande, risposta in meno di un minuto.</li>\n<li>Invio automatico poche ore dopo la chiusura del rapportino.</li>\n<li>Codice intervento nel link: niente domande su nome e data.</li>\n<li>Allarme immediato per voti bassi e problemi non risolti.</li>\n<li>Telefonata al cliente entro un giorno lavorativo.</li>\n<li>Invito alla recensione uguale per tutti, senza incentivi.</li>\n<li>Informativa privacy aggiornata e verificata dal consulente.</li>\n<li>Report mensile con pochi numeri e le azioni decise.</li>\n</ul>\n</div>\n\n<h2>Privacy: cosa sistemare prima</h2>\n<p>Stai trattando i dati dei tuoi clienti per una nuova finalità, quindi l'informativa privacy deve dirlo in modo chiaro, come prevede il GDPR (art. 13). Indica nel questionario chi lo invia, a cosa servono le risposte e per quanto tempo le conservi. Se tra i tuoi clienti ci sono anche privati, o se vuoi usare le risposte anche per proposte commerciali, chiedi al tuo consulente privacy quale base giuridica usare e se serve un consenso specifico. Meglio un passaggio in più all'inizio che un problema dopo.</p>\n\n<h2>Cosa aspettarsi, in modo onesto</h2>\n<p>Non risponderanno tutti, e va bene così: anche poche risposte, se arrivano subito, ti segnalano i problemi che altrimenti scopriresti al rinnovo del contratto. Il valore non sta nel voto medio da mostrare, ma nelle telefonate di recupero fatte in tempo e nelle piccole correzioni che nascono dai commenti. Serve però una persona che se ne occupi: un sistema che raccoglie risposte senza che nessuno le legga è solo un'email in più per il cliente.</p>\n<p>Se vuoi collegare rapportini, questionario, avvisi e report in un unico flusso senza cambiare i tuoi strumenti, è il tipo di lavoro che facciamo con <a href=\"/servizi/innovation-automazioni-ai.html\">Innovation e 404brain</a>: automazioni su misura, partendo da quello che usi già.</p>",
+ "faq": [
+  {
+   "q": "Quante domande deve avere il questionario?",
+   "a": "Tre, al massimo quattro: soddisfazione generale, problema risolto sì o no, un commento facoltativo. Ogni domanda in più riduce le risposte."
+  },
+  {
+   "q": "Posso mandare il link per la recensione Google solo a chi ha dato un voto alto?",
+   "a": "No. Le norme di Google sui contenuti di Maps vietano di sollecitare in modo selettivo le recensioni positive e di scoraggiare quelle negative. L'invito, se c'è, va mostrato a tutti allo stesso modo e senza incentivi."
+  },
+  {
+   "q": "Serve un software apposito?",
+   "a": "Per partire no: bastano un modulo online collegato a un foglio di calcolo o al CRM e un'automazione che lo invii alla chiusura del rapportino. Strumenti più strutturati servono quando i volumi crescono."
+  },
+  {
+   "q": "Cosa devo sistemare sul fronte privacy?",
+   "a": "L'informativa deve indicare anche questa finalità, come prevede l'art. 13 del GDPR. Per i clienti privati o per usi commerciali delle risposte, verifica con il tuo consulente privacy base giuridica ed eventuale consenso."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Contenuti vietati e con limitazioni: manipolazione delle valutazioni (Google Maps)",
+   "url": "https://support.google.com/contributionpolicy/answer/7400114"
+  },
+  {
+   "title": "Suggerimenti per ricevere più recensioni (Guida di Google Business Profile)",
+   "url": "https://support.google.com/business/answer/3474122"
+  },
+  {
+   "title": "Regolamento (UE) 2016/679 (GDPR), EUR-Lex",
+   "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  }
+ ],
+ "photo": {
+  "url": "https://images.unsplash.com/photo-1754039985017-92baef8ae63b?w=2000&q=85&fm=jpg",
+  "author": "Jakub Żerdzicki",
+  "source": "Unsplash",
+  "page": "https://unsplash.com/photos/writing-on-a-checklist-with-a-stylus-OF3jqHO27ko",
+  "focus": 0.5
+ },
+ "mins": 5
+}

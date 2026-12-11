@@ -6,6 +6,30 @@
  "language": "it",
  "items": [
   {
+   "id": "https://pen-pushers.com/insights/questionario-soddisfazione-automatico-dopo-intervento.html",
+   "url": "https://pen-pushers.com/insights/questionario-soddisfazione-automatico-dopo-intervento.html",
+   "title": "Questionario di soddisfazione automatico dopo ogni intervento: come impostarlo",
+   "summary": "Come inviare in automatico un questionario dopo ogni intervento tecnico: 3 domande, allarmi per i voti bassi, recensioni corrette e report mensile.",
+   "image": "https://pen-pushers.com/insights/img/covers/questionario-soddisfazione-automatico-dopo-intervento.jpg",
+   "date_published": "2026-12-11",
+   "tags": [
+    "AI & automazioni"
+   ],
+   "_mins": 5
+  },
+  {
+   "id": "https://pen-pushers.com/insights/presentazione-tecnici-sito-foto-schede-fiducia.html",
+   "url": "https://pen-pushers.com/insights/presentazione-tecnici-sito-foto-schede-fiducia.html",
+   "title": "Presentare i tecnici sul sito: foto e schede che creano fiducia",
+   "summary": "Come presentare i tecnici sul sito aziendale: consenso scritto, foto coerenti, schede brevi e concrete. Una guida per aziende di assistenza e impianti.",
+   "image": "https://pen-pushers.com/insights/img/covers/presentazione-tecnici-sito-foto-schede-fiducia.jpg",
+   "date_published": "2026-12-11",
+   "tags": [
+    "Brand identity"
+   ],
+   "_mins": 5
+  },
+  {
    "id": "https://pen-pushers.com/insights/pagina-preventivo-gratuito-cosa-promettere-cosa-scrivere.html",
    "url": "https://pen-pushers.com/insights/pagina-preventivo-gratuito-cosa-promettere-cosa-scrivere.html",
    "title": "Pagina \"Preventivo gratuito\": cosa promettere e cosa scrivere davvero",
@@ -220,30 +244,6 @@
     "Settori · Ho.Re.Ca. tecnico"
    ],
    "_mins": 5
-  },
-  {
-   "id": "https://pen-pushers.com/insights/magazzino-ricambi-furgoni-tenere-traccia-pezzi-strumenti-semplici.html",
-   "url": "https://pen-pushers.com/insights/magazzino-ricambi-furgoni-tenere-traccia-pezzi-strumenti-semplici.html",
-   "title": "Magazzino ricambi e furgoni: come tenere traccia dei pezzi con strumenti semplici",
-   "summary": "Come un'azienda di assistenza può sapere quali ricambi ha in sede e sui furgoni, con un foglio condiviso, un modulo da telefono e avvisi automatici.",
-   "image": "https://pen-pushers.com/insights/img/covers/magazzino-ricambi-furgoni-tenere-traccia-pezzi-strumenti-semplici.jpg",
-   "date_published": "2026-11-29",
-   "tags": [
-    "AI & automazioni"
-   ],
-   "_mins": 5
-  },
-  {
-   "id": "https://pen-pushers.com/insights/assistenza-forni-professionali-proporre-manutenzione-ristoranti-panifici.html",
-   "url": "https://pen-pushers.com/insights/assistenza-forni-professionali-proporre-manutenzione-ristoranti-panifici.html",
-   "title": "Assistenza forni professionali: come proporre la manutenzione a ristoranti e panifici",
-   "summary": "Come un tecnico di forni professionali può proporre la manutenzione programmata a ristoranti e panifici: tempi, linguaggio, controlli e scadenze.",
-   "image": "https://pen-pushers.com/insights/img/covers/assistenza-forni-professionali-proporre-manutenzione-ristoranti-panifici.jpg",
-   "date_published": "2026-11-29",
-   "tags": [
-    "Settori · Ho.Re.Ca. tecnico"
-   ],
-   "_mins": 6
   }
  ]
 }

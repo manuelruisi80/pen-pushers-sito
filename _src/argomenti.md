@@ -9,12 +9,10 @@
 - Sito di un'azienda tecnica: come misurare le richieste che arrivano davvero
 
 ## Brand identity
-- Presentazione dei tecnici sul sito: foto e schede che creano fiducia
 - Packaging e etichette per ricambi e kit: quando l'immagine aiuta il post-vendita
 - Insegna e vetrofanie della sede: cosa deve leggere chi passa
 
 ## AI & automazioni
-- Questionario di soddisfazione automatico dopo ogni intervento
 - AI per preparare il riepilogo mensile dei contratti in scadenza
 - Calendario squadre condiviso: come sostituire lavagna e telefonate
 
@@ -165,3 +163,5 @@
 - Aumentare i prezzi ai clienti storici: come comunicarlo [fatto 2026-12-09]
 - Pasticcerie e gelaterie artigianali: come proporsi per laboratori e vetrine refrigerate [fatto 2026-12-10]
 - Pagina "Preventivo gratuito": cosa promettere e cosa scrivere davvero [fatto 2026-12-10]
+- Presentazione dei tecnici sul sito: foto e schede che creano fiducia [fatto 2026-12-11]
+- Questionario di soddisfazione automatico dopo ogni intervento [fatto 2026-12-11]
