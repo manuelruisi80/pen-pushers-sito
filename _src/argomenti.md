@@ -1,11 +1,9 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
-- Strutture sanitarie private e RSA: come raggiungere l'ufficio tecnico
 - Panifici industriali e piccoli pastifici: come costruire una lista di prospect per manutenzione
 
 ## Siti web & SEO
-- Google Business Profile: come scegliere la categoria principale e quelle secondarie
 - Sito di un'azienda tecnica: come misurare le richieste che arrivano davvero
 
 ## Brand identity
@@ -165,3 +163,5 @@
 - Pagina "Preventivo gratuito": cosa promettere e cosa scrivere davvero [fatto 2026-12-10]
 - Presentazione dei tecnici sul sito: foto e schede che creano fiducia [fatto 2026-12-11]
 - Questionario di soddisfazione automatico dopo ogni intervento [fatto 2026-12-11]
+- Strutture sanitarie private e RSA: come raggiungere l'ufficio tecnico [fatto 2026-12-12]
+- Google Business Profile: come scegliere la categoria principale e quelle secondarie [fatto 2026-12-12]
