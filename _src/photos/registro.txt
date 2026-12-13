@@ -1,5 +1,1 @@
-  ai-riepilogo-mensile-contratti-in-scadenza: 200 https://images.unsplash.com/photo-1635859890085-ec8cb5466806?w=2000&q=85&fm=jpg image/jpeg
-OK ai-riepilogo-mensile-contratti-in-scadenza (2000, 1333)
-  packaging-etichette-ricambi-kit-immagine-post-vendita: 200 https://images.unsplash.com/photo-1749244768351-2726dc23d26c?w=2000&q=85&fm=jpg image/jpeg
-OK packaging-etichette-ricambi-kit-immagine-post-vendita (2000, 1429)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
