@@ -7,11 +7,9 @@
 - Sito di un'azienda tecnica: come misurare le richieste che arrivano davvero
 
 ## Brand identity
-- Packaging e etichette per ricambi e kit: quando l'immagine aiuta il post-vendita
 - Insegna e vetrofanie della sede: cosa deve leggere chi passa
 
 ## AI & automazioni
-- AI per preparare il riepilogo mensile dei contratti in scadenza
 - Calendario squadre condiviso: come sostituire lavagna e telefonate
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
@@ -165,3 +163,5 @@
 - Questionario di soddisfazione automatico dopo ogni intervento [fatto 2026-12-11]
 - Strutture sanitarie private e RSA: come raggiungere l'ufficio tecnico [fatto 2026-12-12]
 - Google Business Profile: come scegliere la categoria principale e quelle secondarie [fatto 2026-12-12]
+- Packaging e etichette per ricambi e kit: quando l'immagine aiuta il post-vendita [fatto 2026-12-13]
+- AI per preparare il riepilogo mensile dei contratti in scadenza [fatto 2026-12-13]
