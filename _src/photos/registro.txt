@@ -1,5 +1,1 @@
-  panifici-pastifici-lista-prospect-manutenzione: 200 https://images.pexels.com/photos/30918891/pexels-photo-30918891.jpeg?auto=compress&cs=tinysrgb&w=2000 image/jpeg
-OK panifici-pastifici-lista-prospect-manutenzione (2000, 1334)
-  sito-azienda-tecnica-misurare-richieste-reali: 200 https://images.unsplash.com/photo-1758876017929-416c85bb985d?w=2000&q=85&fm=jpg image/jpeg
-OK sito-azienda-tecnica-misurare-richieste-reali (2000, 1125)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
