@@ -1,10 +1,8 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
-- Panifici industriali e piccoli pastifici: come costruire una lista di prospect per manutenzione
 
 ## Siti web & SEO
-- Sito di un'azienda tecnica: come misurare le richieste che arrivano davvero
 
 ## Brand identity
 - Insegna e vetrofanie della sede: cosa deve leggere chi passa
@@ -165,3 +163,5 @@
 - Google Business Profile: come scegliere la categoria principale e quelle secondarie [fatto 2026-12-12]
 - Packaging e etichette per ricambi e kit: quando l'immagine aiuta il post-vendita [fatto 2026-12-13]
 - AI per preparare il riepilogo mensile dei contratti in scadenza [fatto 2026-12-13]
+- Panifici industriali e piccoli pastifici: come costruire una lista di prospect per manutenzione [fatto 2026-12-14]
+- Sito di un'azienda tecnica: come misurare le richieste che arrivano davvero [fatto 2026-12-14]

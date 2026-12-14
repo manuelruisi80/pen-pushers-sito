@@ -6,6 +6,30 @@
  "language": "it",
  "items": [
   {
+   "id": "https://pen-pushers.com/insights/sito-azienda-tecnica-misurare-richieste-reali.html",
+   "url": "https://pen-pushers.com/insights/sito-azienda-tecnica-misurare-richieste-reali.html",
+   "title": "Sito di un'azienda tecnica: come misurare le richieste che arrivano davvero",
+   "summary": "Eventi chiave in Google Analytics 4, scheda Google, parametri UTM e un registro semplice: come capire quante richieste vere porta il sito della tua azienda.",
+   "image": "https://pen-pushers.com/insights/img/covers/sito-azienda-tecnica-misurare-richieste-reali.jpg",
+   "date_published": "2026-12-14",
+   "tags": [
+    "Siti web & SEO"
+   ],
+   "_mins": 5
+  },
+  {
+   "id": "https://pen-pushers.com/insights/panifici-pastifici-lista-prospect-manutenzione.html",
+   "url": "https://pen-pushers.com/insights/panifici-pastifici-lista-prospect-manutenzione.html",
+   "title": "Panifici e pastifici: come costruire una lista di prospect per la manutenzione",
+   "summary": "Come trovare panifici e pastifici della tua zona con i codici ATECO, raccogliere le informazioni utili, dare le priorità e proporre la manutenzione.",
+   "image": "https://pen-pushers.com/insights/img/covers/panifici-pastifici-lista-prospect-manutenzione.jpg",
+   "date_published": "2026-12-14",
+   "tags": [
+    "Lead generation B2B"
+   ],
+   "_mins": 6
+  },
+  {
    "id": "https://pen-pushers.com/insights/ai-riepilogo-mensile-contratti-in-scadenza.html",
    "url": "https://pen-pushers.com/insights/ai-riepilogo-mensile-contratti-in-scadenza.html",
    "title": "AI per il riepilogo mensile dei contratti in scadenza: come impostarlo",
@@ -220,30 +244,6 @@
     "Lead generation B2B"
    ],
    "_mins": 5
-  },
-  {
-   "id": "https://pen-pushers.com/insights/prenotazione-interventi-online-quando-conviene-azienda-assistenza.html",
-   "url": "https://pen-pushers.com/insights/prenotazione-interventi-online-quando-conviene-azienda-assistenza.html",
-   "title": "Prenotazione degli interventi online: quando conviene a un'azienda di assistenza",
-   "summary": "Per quali interventi conviene la prenotazione online, quando è meglio il telefono e come impostarla in 6 passi senza perdere il controllo dell'agenda.",
-   "image": "https://pen-pushers.com/insights/img/covers/prenotazione-interventi-online-quando-conviene-azienda-assistenza.jpg",
-   "date_published": "2026-12-02",
-   "tags": [
-    "AI & automazioni"
-   ],
-   "_mins": 5
-  },
-  {
-   "id": "https://pen-pushers.com/insights/fabbricatori-ghiaccio-proporre-pulizia-manutenzione-bar-hotel.html",
-   "url": "https://pen-pushers.com/insights/fabbricatori-ghiaccio-proporre-pulizia-manutenzione-bar-hotel.html",
-   "title": "Fabbricatori di ghiaccio: come proporre pulizia e manutenzione a bar e hotel",
-   "summary": "Come proporre a bar e hotel la pulizia e la manutenzione dei fabbricatori di ghiaccio: argomenti, frequenza, proposta scritta e momento giusto.",
-   "image": "https://pen-pushers.com/insights/img/covers/fabbricatori-ghiaccio-proporre-pulizia-manutenzione-bar-hotel.jpg",
-   "date_published": "2026-12-02",
-   "tags": [
-    "Settori · Ho.Re.Ca. tecnico"
-   ],
-   "_mins": 6
   }
  ]
 }

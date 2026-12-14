@@ -1,0 +1,56 @@
+{
+ "slug": "sito-azienda-tecnica-misurare-richieste-reali",
+ "date": "2026-12-14",
+ "time": "09:30",
+ "cat": "Siti web & SEO",
+ "title": "Sito di un'azienda tecnica: come misurare le richieste che arrivano davvero",
+ "seo_title": "Sito aziendale: come misurare le richieste reali | Pen-Pushers Publishing",
+ "desc": "Eventi chiave in Google Analytics 4, scheda Google, parametri UTM e un registro semplice: come capire quante richieste vere porta il sito della tua azienda.",
+ "lead": "Il sito porta clienti? In molte aziende tecniche la risposta è un'impressione, non un dato. Le richieste arrivano da modulo, telefono, WhatsApp e scheda Google, e nessuno le conta. Ecco come misurarle con strumenti gratuiti e un po' di ordine.",
+ "motif": "nib",
+ "ig_hook": "Il sito porta clienti? Contali, non indovinare",
+ "ig_caption": "\"Il sito porta lavoro?\" Nella maggior parte delle aziende tecniche la risposta è un'impressione. Le richieste arrivano da modulo, telefono, WhatsApp e scheda Google, e nessuno le conta.\n\nCome misurarle davvero:\n• traccia modulo, telefono e WhatsApp come eventi chiave in Google Analytics 4\n• rendi il numero di telefono cliccabile da cellulare\n• controlla ogni mese chiamate e clic della scheda Google\n• aggiungi i parametri UTM ai link di volantini, QR code e firma email\n• tieni un registro delle richieste con canale, provenienza ed esito\n• confronta i numeri una volta al mese\n\nArticolo completo su pen-pushers.com/insights (link in bio)\n\n#sitoweb #SEO #GoogleAnalytics #GoogleBusinessProfile #aziendetecniche #PMI #marketingB2B #digitale #PenPushersPublishing",
+ "cta_title": "Vuoi un sito che ti dica quante richieste porta?",
+ "cta_text": "Costruiamo siti aziendali con moduli chiari, numeri cliccabili e misurazione delle richieste già impostata. Sito base di 4 pagine a partire da 600 € tasse incluse, SEO e Google Business Profile a partire da 250 €.",
+ "faq": [
+  {
+   "q": "Che cos'è un evento chiave in Google Analytics 4?",
+   "a": "È un'azione che hai contrassegnato come particolarmente importante per la tua attività, per esempio l'invio del modulo di contatto o il clic sul numero di telefono. In passato in Analytics queste azioni si chiamavano conversioni."
+  },
+  {
+   "q": "Le chiamate dalla scheda Google si possono misurare?",
+   "a": "Sì, nella sezione del rendimento del Google Business Profile trovi i clic sul pulsante di chiamata, insieme a clic al sito, indicazioni stradali e messaggi. I dati sono disponibili per i profili verificati."
+  },
+  {
+   "q": "Cosa sono i parametri UTM?",
+   "a": "Sono codici che si aggiungono in coda a un link per indicare a Google Analytics da dove arriva la visita. Quelli da usare sempre sono utm_source, utm_medium e utm_campaign."
+  },
+  {
+   "q": "Serve un CRM per tenere il registro delle richieste?",
+   "a": "Per iniziare basta un foglio condiviso con poche colonne: data, canale, come ci ha trovato, tipo di richiesta ed esito. Un CRM diventa utile quando le richieste aumentano e servono promemoria e storico."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Guida di Analytics · Eventi ed eventi chiave",
+   "url": "https://support.google.com/analytics/answer/13965727?hl=en"
+  },
+  {
+   "title": "Guida di Analytics · Strumenti di creazione URL: raccogli i dati delle campagne con URL personalizzati",
+   "url": "https://support.google.com/analytics/answer/10917952?hl=it"
+  },
+  {
+   "title": "Guida di Google Business Profile · Metriche di rendimento del Profilo dell'attività",
+   "url": "https://support.google.com/business/answer/9918094?hl=it"
+  }
+ ],
+ "photo": {
+  "url": "https://images.unsplash.com/photo-1758876017929-416c85bb985d?w=2000&q=85&fm=jpg",
+  "author": "Vitaly Gariev",
+  "source": "Unsplash",
+  "page": "https://unsplash.com/photos/woman-talking-on-phone-at-desk-with-laptop-rkfyUGkCgEU",
+  "focus": 0.5
+ },
+ "body_html": "<h2>Il problema: \"il sito porta clienti?\" Nessuno lo sa davvero</h2>\n<p>Chiedi al titolare di un'azienda di impianti o di assistenza tecnica se il sito gli porta lavoro. Le risposte più comuni sono due: \"credo di sì, ogni tanto qualcuno scrive\" oppure \"no, il lavoro arriva dal passaparola\". In entrambi i casi è un'impressione, non un dato.</p>\n<p>Succede perché le richieste arrivano da strade diverse. Una mail dal modulo contatti, una telefonata di qualcuno che ha trovato il numero sul sito, un messaggio WhatsApp, un clic su \"Chiama\" dalla scheda Google. Il tecnico che risponde al telefono non chiede \"come ci ha trovato?\", e anche quando lo chiede nessuno lo scrive da nessuna parte. A fine anno resta solo la sensazione.</p>\n<p>Il risultato è che si decide a occhio se rifare il sito, se investire nella SEO o se lasciar perdere. Questo articolo spiega come misurare le richieste vere, con strumenti gratuiti e un po' di ordine, senza diventare esperti di statistiche web.</p>\n\n<h2>Perché le visite non bastano (e cosa contare invece)</h2>\n<p>Molti guardano il numero di visite al sito. È un dato utile, ma non risponde alla domanda che conta. Mille visite di studenti che cercano informazioni valgono meno di dieci visite di gestori di ristoranti con la cella frigorifera ferma.</p>\n<p>Per un'azienda tecnica conviene contare le <strong>azioni che precedono una richiesta</strong>:</p>\n<ul>\n<li>invii del modulo di contatto o di richiesta preventivo;</li>\n<li>clic sul numero di telefono da cellulare;</li>\n<li>clic sul pulsante WhatsApp o sull'indirizzo email;</li>\n<li>chiamate, clic al sito e richieste di indicazioni dalla scheda Google Business Profile.</li>\n</ul>\n<p>E poi, soprattutto, conviene contare quante di queste azioni sono diventate <strong>richieste vere</strong>, cioè un contatto con un bisogno reale, e quante sono diventate preventivi e lavori.</p>\n\n<h2>Il metodo in 5 passi</h2>\n\n<h3>1. Rendi misurabili le azioni sul sito</h3>\n<p>In Google Analytics 4 ogni azione registrata è un evento. Le azioni più importanti per il business si possono contrassegnare come <strong>eventi chiave</strong> (in passato si chiamavano conversioni): per esempio l'invio del modulo, il clic sul telefono, il clic su WhatsApp. Si fa dalla sezione Amministrazione, nella pagina degli eventi chiave. Chi ti segue il sito può impostarli in poco tempo; l'importante è decidere insieme quali azioni contano.</p>\n<p>Un dettaglio pratico: il numero di telefono sul sito deve essere un link cliccabile, non un'immagine o un testo semplice. Altrimenti chi chiama da cellulare lo copia a mano e la chiamata non viene registrata.</p>\n\n<h3>2. Guarda anche la scheda Google</h3>\n<p>Per un'azienda locale molte richieste non passano dal sito ma dalla scheda Google Business Profile. Nella sezione del rendimento trovi, tra le altre metriche, le chiamate (i clic sul pulsante di chiamata), i clic al sito web, le richieste di indicazioni stradali e i messaggi. Sono dati che vedi solo se il profilo è verificato e se accedi con l'account che lo gestisce. Guardali ogni mese insieme a quelli del sito: insieme danno un quadro molto più realistico. Se vuoi capire anche come ti trovano su Google, leggi <a href=\"/insights/google-search-console-titolari-3-report-da-guardare.html\">Google Search Console per titolari</a>.</p>\n\n<h3>3. Segna la provenienza dei link che pubblichi tu</h3>\n<p>Quando metti il link al sito nella firma email, in una newsletter, in un QR code sul furgone o nel volantino di una fiera, puoi aggiungere i parametri UTM. Sono piccoli codici in coda all'indirizzo che dicono a Google Analytics da dove arriva la visita. La guida di Google indica come sempre necessari tre parametri: utm_source (la fonte, per esempio \"volantino\"), utm_medium (il mezzo, per esempio \"qrcode\") e utm_campaign (la campagna, per esempio \"fiera-2026\"). Senza questi segni, tutte queste visite finiscono confuse con il resto.</p>\n\n<h3>4. Tieni un registro delle richieste, anche semplice</h3>\n<p>Questo è il passo che fa la differenza e non richiede alcuno strumento tecnico. Ogni volta che arriva una richiesta, da qualsiasi canale, chi la riceve la segna in un foglio condiviso o nel CRM con poche colonne:</p>\n<ul>\n<li>data e nome del cliente;</li>\n<li>canale: modulo, telefono, WhatsApp, email, passaparola;</li>\n<li>come ci ha trovato: Google, scheda Maps, sito, consiglio di qualcuno, furgone, fiera;</li>\n<li>tipo di richiesta e se è seria (sì / no / da capire);</li>\n<li>esito: preventivo inviato, lavoro acquisito, perso.</li>\n</ul>\n<p>La domanda \"come ci ha trovato?\" va fatta sempre, con naturalezza, alla fine della telefonata. Dopo due o tre mesi hai un dato che nessuno strumento automatico ti dà: quante richieste vere arrivano dal sito e quanti lavori ne nascono.</p>\n\n<h3>5. Guarda i numeri una volta al mese, insieme</h3>\n<p>Una volta al mese bastano quindici minuti. Metti a confronto tre cose: le azioni registrate sul sito e sulla scheda Google, le richieste segnate nel registro, i preventivi e i lavori che ne sono nati. Se il sito registra molti clic sul telefono ma il registro non mostra richieste, forse nessuno risponde negli orari giusti. Se arrivano molte richieste ma poche serie, forse le pagine non spiegano bene cosa fai e in quale zona. Per avere i numeri pronti senza cercarli, può aiutare un <a href=\"/insights/report-settimanale-automatico-titolare-quali-dati-raccogliere.html\">report automatico per il titolare</a>.</p>\n\n<div class=\"box\"><span class=\"mono\">Checklist</span>\n<ul>\n<li>Il modulo, il telefono e WhatsApp sono tracciati come eventi chiave in Google Analytics 4?</li>\n<li>Il numero di telefono sul sito è cliccabile da cellulare?</li>\n<li>Controlli ogni mese chiamate, clic e indicazioni della scheda Google?</li>\n<li>I link su volantini, QR code e firma email hanno i parametri UTM?</li>\n<li>Ogni richiesta finisce in un registro con canale, provenienza ed esito?</li>\n<li>Una volta al mese confronti azioni, richieste e lavori acquisiti?</li>\n</ul>\n</div>\n\n<h2>Cosa aspettarsi in modo onesto</h2>\n<p>Nessun sistema di misura è perfetto. Una parte delle persone rifiuta i cookie di statistica e non viene contata, alcune chiamate arrivano da chi ha salvato il numero mesi prima, e il passaparola spesso passa anche dal sito: il cliente consigliato da un amico cerca comunque il tuo nome su Google prima di chiamare. I numeri vanno letti come tendenze, non come verità al singolo contatto.</p>\n<p>Ma anche un dato imperfetto è molto meglio di un'impressione. Dopo qualche mese sai quali pagine portano richieste, quali canali funzionano e se vale la pena investire di più, o in modo diverso. Se il sito non è costruito per essere misurato, con numeri cliccabili, moduli chiari e pagine per ogni servizio, possiamo occuparcene con il servizio <a href=\"/servizi/sito-web-aziendale.html\">sito web aziendale</a>, e collegarlo a una scheda Google curata con il servizio <a href=\"/servizi/seo-google-business-profile.html\">SEO e Google Business Profile</a>.</p>",
+ "mins": 5
+}
