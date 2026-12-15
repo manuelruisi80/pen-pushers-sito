@@ -5,10 +5,8 @@
 ## Siti web & SEO
 
 ## Brand identity
-- Insegna e vetrofanie della sede: cosa deve leggere chi passa
 
 ## AI & automazioni
-- Calendario squadre condiviso: come sostituire lavagna e telefonate
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
 
@@ -165,3 +163,5 @@
 - AI per preparare il riepilogo mensile dei contratti in scadenza [fatto 2026-12-13]
 - Panifici industriali e piccoli pastifici: come costruire una lista di prospect per manutenzione [fatto 2026-12-14]
 - Sito di un'azienda tecnica: come misurare le richieste che arrivano davvero [fatto 2026-12-14]
+- Insegna e vetrofanie della sede: cosa deve leggere chi passa [fatto 2026-12-15]
+- Calendario squadre condiviso: come sostituire lavagna e telefonate [fatto 2026-12-15]
