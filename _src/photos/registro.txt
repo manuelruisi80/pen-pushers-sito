@@ -1,5 +1,1 @@
-  calendario-squadre-condiviso-sostituire-lavagna-telefonate: 200 https://images.unsplash.com/photo-1759215524443-2bd761173bbb?w=2000&q=85&fm=jpg image/jpeg
-OK calendario-squadre-condiviso-sostituire-lavagna-telefonate (2000, 1333)
-  insegna-vetrofanie-sede-aziendale-cosa-scrivere: 200 https://images.unsplash.com/photo-1774161273550-2195b8feadd0?w=2000&q=85&fm=jpg image/jpeg
-OK insegna-vetrofanie-sede-aziendale-cosa-scrivere (2000, 1333)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
