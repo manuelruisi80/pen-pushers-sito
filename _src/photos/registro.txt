@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  condizioni-generali-di-vendita-come-scriverle-chiare: 200 https://images.unsplash.com/photo-1763729805496-b5dbf7f00c79?w=2000&q=85&fm=jpg image/jpeg
+OK condizioni-generali-di-vendita-come-scriverle-chiare (1339, 2000)
+  contratto-manutenzione-insieme-installazione-come-proporlo: 200 https://images.unsplash.com/photo-1792799888905-8696bd32a11a?w=2000&q=85&fm=jpg image/jpeg
+OK contratto-manutenzione-insieme-installazione-come-proporlo (1333, 2000)
+foto scaricate: 2, errori: 0
