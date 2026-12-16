@@ -11,7 +11,6 @@
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
 
 ## Crescita & vendite
-- Vendere il contratto di manutenzione insieme all'installazione: come proporlo
 - Clienti che pagano in ritardo: come decidere se continuare a lavorare con loro
 - Upselling per aziende di assistenza: cosa proporre durante l'intervento senza forzare
 - Garanzia e post-vendita: come trasformarli in contratti di assistenza
@@ -19,7 +18,6 @@
 - Visita commerciale dal cliente: come prepararla in 30 minuti
 
 ## Guide pratiche
-- Come scrivere le condizioni generali di vendita in modo chiaro (con il supporto di un legale)
 - Come gestire un reclamo del cliente per email: struttura e tono
 - Come preparare un rapporto di sopralluogo che il cliente capisce
 - Checklist: 10 cose da controllare nella presenza online della tua azienda
@@ -165,3 +163,5 @@
 - Sito di un'azienda tecnica: come misurare le richieste che arrivano davvero [fatto 2026-12-14]
 - Insegna e vetrofanie della sede: cosa deve leggere chi passa [fatto 2026-12-15]
 - Calendario squadre condiviso: come sostituire lavagna e telefonate [fatto 2026-12-15]
+- Vendere il contratto di manutenzione insieme all'installazione: come proporlo [fatto 2026-12-16]
+- Come scrivere le condizioni generali di vendita in modo chiaro (con il supporto di un legale) [fatto 2026-12-16]
