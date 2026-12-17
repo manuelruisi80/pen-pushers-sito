@@ -1,24 +1,37 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
+- Campeggi e villaggi turistici: come proporre manutenzioni prima dell'apertura stagionale
+- Agenzie immobiliari commerciali: come farsi segnalare i locali che cambiano gestione
+- Referente giusto in azienda: come capire chi decide su impianti e manutenzioni
 
 ## Siti web & SEO
+- Intelligenza artificiale e ricerca su Google: cosa cambia per il sito di un'azienda tecnica
+- Pagina "Lavora con noi": come scriverla per trovare tecnici
+- Sito aziendale e accessibilità: cosa controllare e chi è obbligato (solo fonti ufficiali)
 
 ## Brand identity
+- Slogan aziendale: serve davvero a un'azienda tecnica? Come scriverne uno utile
+- Manuale d'uso del marchio in 4 pagine: cosa dare a tipografi e fornitori
+- Stand in fiera per una piccola azienda: cosa mettere in vista con poco spazio
 
 ## AI & automazioni
+- Regole interne sull'uso dell'AI: una pagina da dare ai dipendenti
+- Verbali di riunione con l'AI: come trasformarli in compiti assegnati
+- Inserimento manuale dei dati: come trovare le operazioni da automatizzare per prime
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
+- Pizzerie: come proporre assistenza su forni, impastatrici e banchi refrigerati
+- Fotovoltaico aziendale: come proporre pulizia e controlli periodici
+- Porte automatiche e cancelli: come acquisire contratti di manutenzione da aziende e condomini
 
 ## Crescita & vendite
-- Clienti che pagano in ritardo: come decidere se continuare a lavorare con loro
 - Upselling per aziende di assistenza: cosa proporre durante l'intervento senza forzare
 - Garanzia e post-vendita: come trasformarli in contratti di assistenza
 - Contratto di manutenzione in scadenza: come proporre il rinnovo con un mese di anticipo
 - Visita commerciale dal cliente: come prepararla in 30 minuti
 
 ## Guide pratiche
-- Come gestire un reclamo del cliente per email: struttura e tono
 - Come preparare un rapporto di sopralluogo che il cliente capisce
 - Checklist: 10 cose da controllare nella presenza online della tua azienda
 - Come scrivere la pagina "Chi siamo" di un'azienda tecnica
@@ -165,3 +178,5 @@
 - Calendario squadre condiviso: come sostituire lavagna e telefonate [fatto 2026-12-15]
 - Vendere il contratto di manutenzione insieme all'installazione: come proporlo [fatto 2026-12-16]
 - Come scrivere le condizioni generali di vendita in modo chiaro (con il supporto di un legale) [fatto 2026-12-16]
+- Clienti che pagano in ritardo: come decidere se continuare a lavorare con loro [fatto 2026-12-17]
+- Come gestire un reclamo del cliente per email: struttura e tono [fatto 2026-12-17]

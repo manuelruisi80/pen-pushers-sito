@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  clienti-che-pagano-in-ritardo-continuare-o-fermarsi: 200 https://images.unsplash.com/photo-1626266061368-46a8f578ddd6?w=2000&q=85&fm=jpg image/jpeg
+OK clienti-che-pagano-in-ritardo-continuare-o-fermarsi (2000, 1333)
+  rispondere-reclamo-cliente-email-struttura-tono-esempi: 200 https://images.unsplash.com/photo-1713946598664-b753ed24f9a9?w=2000&q=85&fm=jpg image/jpeg
+OK rispondere-reclamo-cliente-email-struttura-tono-esempi (2000, 1125)
+foto scaricate: 2, errori: 0
