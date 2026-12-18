@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  campeggi-villaggi-turistici-manutenzioni-prima-apertura-stagionale: 200 https://images.unsplash.com/photo-1652946336807-bd35785ef268?w=2000&q=85&fm=jpg image/jpeg
+OK campeggi-villaggi-turistici-manutenzioni-prima-apertura-stagionale (2000, 1333)
+  intelligenza-artificiale-ricerca-google-sito-azienda-tecnica: 200 https://images.unsplash.com/photo-1516382799247-87df95d790b7?w=2000&q=85&fm=jpg image/jpeg
+OK intelligenza-artificiale-ricerca-google-sito-azienda-tecnica (2000, 1328)
+foto scaricate: 2, errori: 0
