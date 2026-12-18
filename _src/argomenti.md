@@ -1,12 +1,10 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
-- Campeggi e villaggi turistici: come proporre manutenzioni prima dell'apertura stagionale
 - Agenzie immobiliari commerciali: come farsi segnalare i locali che cambiano gestione
 - Referente giusto in azienda: come capire chi decide su impianti e manutenzioni
 
 ## Siti web & SEO
-- Intelligenza artificiale e ricerca su Google: cosa cambia per il sito di un'azienda tecnica
 - Pagina "Lavora con noi": come scriverla per trovare tecnici
 - Sito aziendale e accessibilità: cosa controllare e chi è obbligato (solo fonti ufficiali)
 
@@ -180,3 +178,5 @@
 - Come scrivere le condizioni generali di vendita in modo chiaro (con il supporto di un legale) [fatto 2026-12-16]
 - Clienti che pagano in ritardo: come decidere se continuare a lavorare con loro [fatto 2026-12-17]
 - Come gestire un reclamo del cliente per email: struttura e tono [fatto 2026-12-17]
+- Campeggi e villaggi turistici: come proporre manutenzioni prima dell'apertura stagionale [fatto 2026-12-18]
+- Intelligenza artificiale e ricerca su Google: cosa cambia per il sito di un'azienda tecnica [fatto 2026-12-18]
