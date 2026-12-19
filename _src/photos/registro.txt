@@ -1,5 +1,1 @@
-  regole-uso-ai-dipendenti-pagina-interna-pmi: 200 https://images.unsplash.com/photo-1702047094974-a3475a6e37f5?w=2000&q=85&fm=jpg image/jpeg
-OK regole-uso-ai-dipendenti-pagina-interna-pmi (1333, 2000)
-  slogan-aziendale-azienda-tecnica-come-scriverlo: 200 https://images.unsplash.com/photo-1765867967050-30db3e7a3be8?w=2000&q=85&fm=jpg image/jpeg
-OK slogan-aziendale-azienda-tecnica-come-scriverlo (1378, 2000)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
