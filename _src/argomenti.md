@@ -9,12 +9,10 @@
 - Sito aziendale e accessibilità: cosa controllare e chi è obbligato (solo fonti ufficiali)
 
 ## Brand identity
-- Slogan aziendale: serve davvero a un'azienda tecnica? Come scriverne uno utile
 - Manuale d'uso del marchio in 4 pagine: cosa dare a tipografi e fornitori
 - Stand in fiera per una piccola azienda: cosa mettere in vista con poco spazio
 
 ## AI & automazioni
-- Regole interne sull'uso dell'AI: una pagina da dare ai dipendenti
 - Verbali di riunione con l'AI: come trasformarli in compiti assegnati
 - Inserimento manuale dei dati: come trovare le operazioni da automatizzare per prime
 
@@ -180,3 +178,5 @@
 - Come gestire un reclamo del cliente per email: struttura e tono [fatto 2026-12-17]
 - Campeggi e villaggi turistici: come proporre manutenzioni prima dell'apertura stagionale [fatto 2026-12-18]
 - Intelligenza artificiale e ricerca su Google: cosa cambia per il sito di un'azienda tecnica [fatto 2026-12-18]
+- Slogan aziendale: serve davvero a un'azienda tecnica? Come scriverne uno utile [fatto 2026-12-19]
+- Regole interne sull'uso dell'AI: una pagina da dare ai dipendenti [fatto 2026-12-19]
