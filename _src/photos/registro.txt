@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  agenzie-immobiliari-commerciali-segnalare-locali-cambio-gestione: 200 https://images.unsplash.com/photo-1794594592622-88719e62555e?w=2000&q=85&fm=jpg image/jpeg
+OK agenzie-immobiliari-commerciali-segnalare-locali-cambio-gestione (1125, 2000)
+  pagina-lavora-con-noi-come-scriverla-trovare-tecnici: 200 https://images.unsplash.com/photo-1758518731694-41ea7fa6a2d9?w=2000&q=85&fm=jpg image/jpeg
+OK pagina-lavora-con-noi-come-scriverla-trovare-tecnici (2000, 1125)
+foto scaricate: 2, errori: 0
