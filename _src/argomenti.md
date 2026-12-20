@@ -1,11 +1,9 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
-- Agenzie immobiliari commerciali: come farsi segnalare i locali che cambiano gestione
 - Referente giusto in azienda: come capire chi decide su impianti e manutenzioni
 
 ## Siti web & SEO
-- Pagina "Lavora con noi": come scriverla per trovare tecnici
 - Sito aziendale e accessibilità: cosa controllare e chi è obbligato (solo fonti ufficiali)
 
 ## Brand identity
@@ -180,3 +178,5 @@
 - Intelligenza artificiale e ricerca su Google: cosa cambia per il sito di un'azienda tecnica [fatto 2026-12-18]
 - Slogan aziendale: serve davvero a un'azienda tecnica? Come scriverne uno utile [fatto 2026-12-19]
 - Regole interne sull'uso dell'AI: una pagina da dare ai dipendenti [fatto 2026-12-19]
+- Agenzie immobiliari commerciali: come farsi segnalare i locali che cambiano gestione [fatto 2026-12-20]
+- Pagina "Lavora con noi": come scriverla per trovare tecnici [fatto 2026-12-20]
