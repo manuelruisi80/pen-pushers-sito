@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  manuale-uso-marchio-4-pagine-tipografi-fornitori: 200 https://images.unsplash.com/photo-1715154470884-1c2be0b0129f?w=2000&q=85&fm=jpg image/jpeg
+OK manuale-uso-marchio-4-pagine-tipografi-fornitori (1330, 2000)
+  verbali-riunione-ai-trasformarli-compiti-assegnati: 200 https://images.unsplash.com/photo-1781246212288-7fa538344718?w=2000&q=85&fm=jpg image/jpeg
+OK verbali-riunione-ai-trasformarli-compiti-assegnati (2000, 1333)
+foto scaricate: 2, errori: 0
