@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  referente-giusto-azienda-chi-decide-impianti-manutenzioni: 200 https://images.unsplash.com/photo-1742112125567-3e8967bad60f?w=2000&q=85&fm=jpg image/jpeg
+OK referente-giusto-azienda-chi-decide-impianti-manutenzioni (2000, 1333)
+  sito-aziendale-accessibilita-cosa-controllare-chi-e-obbligato: 200 https://images.unsplash.com/photo-1574887427561-d3d5d58c9273?w=2000&q=85&fm=jpg image/jpeg
+OK sito-aziendale-accessibilita-cosa-controllare-chi-e-obbligato (2000, 1500)
+foto scaricate: 2, errori: 0
