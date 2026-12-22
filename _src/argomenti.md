@@ -1,10 +1,8 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
-- Referente giusto in azienda: come capire chi decide su impianti e manutenzioni
 
 ## Siti web & SEO
-- Sito aziendale e accessibilità: cosa controllare e chi è obbligato (solo fonti ufficiali)
 
 ## Brand identity
 - Stand in fiera per una piccola azienda: cosa mettere in vista con poco spazio
@@ -180,3 +178,5 @@
 - Pagina "Lavora con noi": come scriverla per trovare tecnici [fatto 2026-12-20]
 - Manuale d'uso del marchio in 4 pagine: cosa dare a tipografi e fornitori [fatto 2026-12-21]
 - Verbali di riunione con l'AI: come trasformarli in compiti assegnati [fatto 2026-12-21]
+- Referente giusto in azienda: come capire chi decide su impianti e manutenzioni [fatto 2026-12-22]
+- Sito aziendale e accessibilità: cosa controllare e chi è obbligato (solo fonti ufficiali) [fatto 2026-12-22]

@@ -1,0 +1,64 @@
+{
+ "slug": "sito-aziendale-accessibilita-cosa-controllare-chi-e-obbligato",
+ "date": "2026-12-22",
+ "time": "09:30",
+ "cat": "Siti web & SEO",
+ "title": "Accessibilità del sito aziendale: chi è obbligato e cosa controllare",
+ "seo_title": "Accessibilità del sito aziendale: obblighi e controlli | Pen-Pushers Publishing",
+ "desc": "Accessibilità del sito aziendale: chi è obbligato secondo le norme in vigore, chi è escluso e 10 controlli pratici da fare anche se non hai obblighi.",
+ "lead": "Dal 28 giugno 2025 si parla molto di accessibilità dei siti, e qualche titolare si è chiesto se rischia una sanzione. La risposta dipende da cosa fa il sito e da quanto è grande l'azienda. Ma anche chi non ha obblighi ha buoni motivi per fare qualche controllo.",
+ "mins": 6,
+ "motif": "grid",
+ "ig_hook": "Il tuo sito si usa anche senza mouse?",
+ "ig_caption": "Accessibilità dei siti: obbligo per tutti? No. Ma ignorarla è comunque un errore.\n\nCosa dicono le norme, in breve:\n• la Legge 4/2004 riguarda la PA e i privati con fatturato medio oltre 500 milioni\n• dal 28 giugno 2025 l'European Accessibility Act copre alcuni servizi, come l'e-commerce verso i consumatori\n• le microimprese che forniscono servizi sono esentate\n\nCosa controllare comunque: contrasto dei testi, descrizione delle immagini, uso con la tastiera, moduli con etichette chiare, PDF leggibili.\n\nUn sito accessibile si legge meglio da tutti, anche dal telefono.\n\nArticolo completo su pen-pushers.com/insights (link in bio)\n\n#accessibilità #sitoweb #sitiinternet #pmi #webdesign #europeanaccessibilityact #imprenditori #digitalizzazione #PenPushersPublishing",
+ "cta_title": "Vuoi un sito chiaro, leggibile e facile da usare per tutti?",
+ "cta_text": "Progettiamo siti aziendali con testi leggibili, contrasti corretti e pagine costruite con una struttura ordinata. Sito base di 4 pagine a partire da 600 € tasse incluse.",
+ "body_html": "<h2>Il problema: \"devo adeguare il sito o rischio?\"</h2>\n<p>Il titolare di un'azienda di impianti riceve una email allarmante: <em>\"Dal 28 giugno 2025 l'accessibilità dei siti è obbligatoria, mettiti in regola o rischi sanzioni\"</em>. In allegato, l'offerta per un plugin da installare subito. Il dubbio è legittimo: il mio sito vetrina, con quattro pagine e un modulo contatti, rientra davvero?</p>\n<p>Per rispondere bisogna separare due cose: <strong>chi ha un obbligo di legge</strong> e <strong>cosa conviene fare comunque</strong>. Qui trovi entrambe, con un avvertimento: questo articolo spiega il quadro generale, non sostituisce il parere di un legale sul tuo caso.</p>\n\n<h2>Chi è obbligato: le due norme da conoscere</h2>\n<h3>1. La Legge 4/2004 (\"Legge Stanca\")</h3>\n<p>È la legge italiana sull'accessibilità degli strumenti informatici. Riguarda prima di tutto la pubblica amministrazione. Per i privati, secondo quanto comunicato da AgID, si applica ai soggetti che offrono servizi al pubblico tramite siti web o app e hanno un <strong>fatturato medio, negli ultimi tre anni di attività, superiore a 500 milioni di euro</strong>. È evidente che la gran parte delle PMI ne resta fuori.</p>\n<h3>2. L'European Accessibility Act</h3>\n<p>È la Direttiva (UE) 2019/882, recepita in Italia con il <strong>Decreto legislativo 82/2022</strong>. Si applica ai prodotti e servizi immessi sul mercato <strong>dopo il 28 giugno 2025</strong>. Non riguarda tutti i siti, ma un elenco preciso di prodotti e servizi: tra gli altri, computer e smartphone, terminali di pagamento e biglietterie automatiche, servizi bancari, trasporto passeggeri, comunicazioni elettroniche, libri digitali e <strong>commercio elettronico</strong> rivolto ai consumatori.</p>\n<p>C'è un'esclusione importante: le <strong>microimprese che forniscono servizi</strong> sono esentate dai requisiti per i servizi. La direttiva definisce microimpresa quella con meno di 10 persone occupate e un fatturato annuo, o un totale di bilancio annuo, non superiore a 2 milioni di euro. Per le imprese di dimensioni maggiori la direttiva prevede anche la possibilità di dimostrare un \"onere sproporzionato\", ma va motivata e documentata: non è una scappatoia automatica.</p>\n<p>Nel 2026 AgID ha pubblicato le linee guida sull'accessibilità dei servizi previste dal decreto e ha attivato una piattaforma online dove gli utenti possono segnalare i servizi non accessibili.</p>\n\n<h3>Allora il mio sito rientra?</h3>\n<ul>\n<li><strong>Sito vetrina di un'azienda tecnica B2B</strong>, senza vendita online ai consumatori: in genere non rientra nei servizi elencati dall'European Accessibility Act, né nella Legge 4/2004 se il fatturato è sotto la soglia.</li>\n<li><strong>E-commerce che vende a privati</strong> (per esempio ricambi o accessori): può rientrare, salvo che tu sia una microimpresa. Qui serve una verifica seria.</li>\n<li><strong>Area clienti, prenotazioni o pagamenti online</strong>: dipende dal servizio. Meglio chiedere a un legale prima di dare per scontato di essere fuori.</li>\n</ul>\n<p>In ogni caso, diffida di chi promette di \"mettere in regola\" un sito con un plugin in cinque minuti: gli strumenti automatici aiutano, ma non sostituiscono una verifica fatta da persone.</p>\n\n<h2>Perché conviene occuparsene anche se non sei obbligato</h2>\n<p>Un sito accessibile è prima di tutto un sito <strong>più facile da usare per tutti</strong>: per il cliente che ti cerca dal telefono in un locale tecnico mal illuminato, per il responsabile acquisti che ingrandisce il testo, per chi ha difficoltà di vista o non usa il mouse. Molti accorgimenti coincidono con le buone pratiche di chiarezza e di struttura delle pagine, le stesse che aiutano anche chi visita il sito da smartphone, come abbiamo visto parlando degli <a href=\"/insights/sito-da-telefono-errori-che-fanno-scappare-clienti.html\">errori del sito da telefono</a>.</p>\n<p>Il riferimento tecnico internazionale sono le <strong>WCAG</strong> (Web Content Accessibility Guidelines) del W3C: la versione 2.2 è diventata raccomandazione ufficiale nell'ottobre 2023.</p>\n\n<h2>10 controlli che puoi fare tu, in mezz'ora</h2>\n<ol>\n<li><strong>Contrasto dei testi.</strong> Testo grigio chiaro su fondo bianco o testo su una foto si legge male. Il testo deve staccare bene dallo sfondo.</li>\n<li><strong>Dimensione e zoom.</strong> Ingrandisci la pagina al 200% dal browser: il testo deve restare leggibile, senza parti tagliate o sovrapposte.</li>\n<li><strong>Navigazione da tastiera.</strong> Premi più volte il tasto Tab: devi vedere dove ti trovi e raggiungere menu, pulsanti e moduli senza usare il mouse.</li>\n<li><strong>Testi alternativi delle immagini.</strong> Le foto dei lavori e i loghi dei marchi trattati devono avere una breve descrizione; le immagini solo decorative no.</li>\n<li><strong>Titoli in ordine.</strong> Ogni pagina ha un titolo principale e sottotitoli in sequenza logica, non scelti solo per la grandezza del carattere.</li>\n<li><strong>Link che si capiscono.</strong> \"Scopri il servizio di manutenzione\" è meglio di \"clicca qui\", perché ha senso anche letto da solo.</li>\n<li><strong>Moduli chiari.</strong> Ogni campo ha un'etichetta visibile, gli errori sono spiegati a parole e non solo con un bordo rosso.</li>\n<li><strong>Colore non come unico segnale.</strong> \"I campi in rosso sono obbligatori\" non funziona per chi non distingue i colori: aggiungi un asterisco o la parola \"obbligatorio\".</li>\n<li><strong>PDF e schede tecniche.</strong> Un catalogo scansionato come immagine non si legge con gli strumenti di sintesi vocale. Quando puoi, pubblica PDF con testo selezionabile o metti le informazioni principali direttamente in pagina.</li>\n<li><strong>Video.</strong> Se pubblichi video dei lavori o tutorial, aggiungi i sottotitoli: servono anche a chi guarda senza audio.</li>\n</ol>\n\n<div class=\"box\"><span class=\"mono\">In sintesi</span><ul>\n<li>La Legge 4/2004 vale per la PA e per i privati sopra i 500 milioni di fatturato medio.</li>\n<li>L'European Accessibility Act copre servizi specifici, come l'e-commerce verso i consumatori, dal 28 giugno 2025.</li>\n<li>Le microimprese che forniscono servizi sono esentate.</li>\n<li>Per i casi dubbi, verifica con un legale.</li>\n<li>Anche senza obblighi, i 10 controlli migliorano il sito per tutti i visitatori.</li>\n</ul></div>\n\n<h2>Cosa aspettarsi, in modo onesto</h2>\n<p>Questi controlli non trasformano il sito in un sito \"certificato\": per una verifica completa servono test più approfonditi, anche con le tecnologie che usano le persone con disabilità. Gli strumenti automatici gratuiti, come Lighthouse integrato in Chrome, trovano una parte dei problemi, non tutti. Ma partire da qui ti fa correggere gli errori più evidenti, quelli che rendono il sito faticoso per chiunque.</p>\n<p>Se stai rifacendo il sito, è il momento giusto: impostare bene contrasti, titoli e moduli fin dall'inizio costa molto meno che correggere dopo. È uno degli aspetti che curiamo quando progettiamo un <a href=\"/servizi/sito-web-aziendale.html\">sito web aziendale</a>.</p>",
+ "faq": [
+  {
+   "q": "Il mio sito vetrina deve essere accessibile per legge?",
+   "a": "Se la tua azienda non vende online ai consumatori e non supera la soglia di 500 milioni di fatturato medio prevista per i privati dalla Legge 4/2004, in genere no. Per i casi particolari, come aree clienti o pagamenti online, chiedi un parere a un legale."
+  },
+  {
+   "q": "Sono una piccola azienda con un e-commerce: sono esentato?",
+   "a": "Le microimprese che forniscono servizi sono esentate dai requisiti dell'European Accessibility Act. La direttiva le definisce come imprese con meno di 10 persone occupate e fatturato annuo o totale di bilancio non superiore a 2 milioni di euro. Se superi anche una sola di queste soglie, verifica la tua posizione."
+  },
+  {
+   "q": "Basta installare un plugin per l'accessibilità?",
+   "a": "No. Un plugin può aggiungere comandi come l'ingrandimento del testo, ma non corregge contrasti, struttura dei titoli, moduli o documenti PDF. Servono interventi sul sito e una verifica fatta da persone."
+  },
+  {
+   "q": "Quali sono le regole tecniche di riferimento?",
+   "a": "Il riferimento internazionale sono le WCAG del W3C, oggi alla versione 2.2. Le norme europee e le linee guida AgID richiamano standard tecnici che si basano su questi criteri."
+  }
+ ],
+ "sources": [
+  {
+   "title": "EUR-Lex – Direttiva (UE) 2019/882 sui requisiti di accessibilità dei prodotti e dei servizi",
+   "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj?locale=it"
+  },
+  {
+   "title": "La tua Europa – Requisiti di accessibilità per servizi e prodotti",
+   "url": "https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/accessibility/index_it.htm"
+  },
+  {
+   "title": "AgID – Accessibilità, emanate le Linee guida per i privati (Legge 4/2004)",
+   "url": "https://www.agid.gov.it/it/agenzia/stampa-e-comunicazione/notizie/2022/05/06/accessibilita-emanate-linee-guida-i-privati"
+  },
+  {
+   "title": "AgID – European Accessibility Act: pubblicate le linee guida sull'accessibilità dei servizi",
+   "url": "https://www.agid.gov.it/it/notizie/european-accessibility-act-eaa-pubblicate-le-linee-guida-agid-sullaccessibilita-dei-servizi"
+  },
+  {
+   "title": "W3C – WCAG 2.2 is a W3C Recommendation",
+   "url": "https://www.w3.org/WAI/news/2023-10-05/wcag22rec"
+  }
+ ],
+ "photo": {
+  "url": "https://images.unsplash.com/photo-1574887427561-d3d5d58c9273?w=2000&q=85&fm=jpg",
+  "author": "Compagnons",
+  "source": "Unsplash",
+  "page": "https://unsplash.com/photos/4MoIpDcSlr4",
+  "focus": 0.5
+ }
+}
