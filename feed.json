@@ -6,6 +6,30 @@
  "language": "it",
  "items": [
   {
+   "id": "https://pen-pushers.com/insights/inserimento-manuale-dati-quali-operazioni-automatizzare-prima.html",
+   "url": "https://pen-pushers.com/insights/inserimento-manuale-dati-quali-operazioni-automatizzare-prima.html",
+   "title": "Inserimento manuale dei dati: quali operazioni automatizzare per prime",
+   "summary": "Metodo semplice per una PMI tecnica: una settimana di osservazione, un punteggio a quattro domande e i dati già digitali da cui partire ad automatizzare.",
+   "image": "https://pen-pushers.com/insights/img/covers/inserimento-manuale-dati-quali-operazioni-automatizzare-prima.jpg",
+   "date_published": "2026-12-23",
+   "tags": [
+    "AI & automazioni"
+   ],
+   "_mins": 5
+  },
+  {
+   "id": "https://pen-pushers.com/insights/stand-fiera-piccola-azienda-cosa-mettere-in-vista.html",
+   "url": "https://pen-pushers.com/insights/stand-fiera-piccola-azienda-cosa-mettere-in-vista.html",
+   "title": "Stand in fiera per una piccola azienda: cosa mettere in vista con pochi metri",
+   "summary": "Come progettare uno stand piccolo per un'azienda tecnica: la frase giusta, tre servizi, le altezze, un oggetto vero e le regole del regolamento tecnico.",
+   "image": "https://pen-pushers.com/insights/img/covers/stand-fiera-piccola-azienda-cosa-mettere-in-vista.jpg",
+   "date_published": "2026-12-23",
+   "tags": [
+    "Brand identity"
+   ],
+   "_mins": 5
+  },
+  {
    "id": "https://pen-pushers.com/insights/sito-aziendale-accessibilita-cosa-controllare-chi-e-obbligato.html",
    "url": "https://pen-pushers.com/insights/sito-aziendale-accessibilita-cosa-controllare-chi-e-obbligato.html",
    "title": "Accessibilità del sito aziendale: chi è obbligato e cosa controllare",
@@ -220,30 +244,6 @@
     "Lead generation B2B"
    ],
    "_mins": 6
-  },
-  {
-   "id": "https://pen-pushers.com/insights/ai-riepilogo-mensile-contratti-in-scadenza.html",
-   "url": "https://pen-pushers.com/insights/ai-riepilogo-mensile-contratti-in-scadenza.html",
-   "title": "AI per il riepilogo mensile dei contratti in scadenza: come impostarlo",
-   "summary": "Come usare l'AI per estrarre le date dai contratti e ricevere ogni mese un riepilogo delle scadenze, con preavvisi, azioni e controllo umano.",
-   "image": "https://pen-pushers.com/insights/img/covers/ai-riepilogo-mensile-contratti-in-scadenza.jpg",
-   "date_published": "2026-12-13",
-   "tags": [
-    "AI & automazioni"
-   ],
-   "_mins": 5
-  },
-  {
-   "id": "https://pen-pushers.com/insights/packaging-etichette-ricambi-kit-immagine-post-vendita.html",
-   "url": "https://pen-pushers.com/insights/packaging-etichette-ricambi-kit-immagine-post-vendita.html",
-   "title": "Packaging ed etichette per ricambi e kit: quando l'immagine aiuta il post-vendita",
-   "summary": "Come progettare etichette e confezioni per ricambi e kit che il cliente capisce: dati utili, nomi coerenti, distinta, riordino e regole ambientali.",
-   "image": "https://pen-pushers.com/insights/img/covers/packaging-etichette-ricambi-kit-immagine-post-vendita.jpg",
-   "date_published": "2026-12-13",
-   "tags": [
-    "Brand identity"
-   ],
-   "_mins": 5
   }
  ]
 }

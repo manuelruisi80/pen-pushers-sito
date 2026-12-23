@@ -5,10 +5,8 @@
 ## Siti web & SEO
 
 ## Brand identity
-- Stand in fiera per una piccola azienda: cosa mettere in vista con poco spazio
 
 ## AI & automazioni
-- Inserimento manuale dei dati: come trovare le operazioni da automatizzare per prime
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
 - Pizzerie: come proporre assistenza su forni, impastatrici e banchi refrigerati
@@ -180,3 +178,5 @@
 - Verbali di riunione con l'AI: come trasformarli in compiti assegnati [fatto 2026-12-21]
 - Referente giusto in azienda: come capire chi decide su impianti e manutenzioni [fatto 2026-12-22]
 - Sito aziendale e accessibilità: cosa controllare e chi è obbligato (solo fonti ufficiali) [fatto 2026-12-22]
+- Stand in fiera per una piccola azienda: cosa mettere in vista con poco spazio [fatto 2026-12-23]
+- Inserimento manuale dei dati: come trovare le operazioni da automatizzare per prime [fatto 2026-12-23]
