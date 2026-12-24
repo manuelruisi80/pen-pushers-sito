@@ -9,7 +9,7 @@
  "lead": "In pizzeria il servizio regge su tre macchine: forno, impastatrice e banco refrigerato. Quando una si ferma il sabato sera, il titolare chiama chiunque risponda. Ecco come diventare il tecnico che chiama per primo.",
  "mins": 6,
  "motif": "funnel",
- "ig_hook": "Forno, impastatrice, banco frigo: un solo tecnico.",
+ "ig_hook": "Un solo tecnico per tutta la pizzeria.",
  "ig_caption": "Sabato sera, pizzeria piena, il banco frigo non tiene la temperatura. Il titolare chiama chiunque risponda.\n\nSe fai assistenza Ho.Re.Ca., alle pizzerie puoi proporre qualcosa di più di una riparazione:\n• presentati come il tecnico della \"linea della pizza\": impastatrice, banco refrigerato, forno\n• una checklist chiara per ogni macchina\n• visite nel giorno di chiusura o negli orari morti\n• due livelli di servizio, spiegati in una riga\n• una lista di pizzerie che non possono permettersi fermi\n• il primo guasto come biglietto da visita\n\nArticolo completo su pen-pushers.com/insights (link in bio)\n\n#pizzeria #horeca #assistenzatecnica #manutenzione #ristorazione #refrigerazione #forniprofessionali #pmi #PenPushersPublishing",
  "cta_title": "Vuoi una lista di pizzerie e ristoranti da contattare nella tua zona?",
  "cta_text": "Con KRELIA costruiamo e aggiorniamo la lista dei locali giusti per la tua assistenza e la teniamo in un CRM semplice, con i richiami in agenda. Prezzi di riferimento: installazione 350 €, ricerca continua 399 €/mese.",
@@ -39,10 +39,10 @@
   }
  ],
  "photo": {
-  "url": "https://images.unsplash.com/photo-1710575341655-0062ead9f389?w=2000&q=85&fm=jpg",
-  "author": "Ricardo Resende",
+  "url": "https://images.unsplash.com/photo-1706011465964-7a226eea129a?w=2000&q=85&fm=jpg",
+  "author": "Ambitious Studio* | Rick Barrett",
   "source": "Unsplash",
-  "page": "https://unsplash.com/photos/a-pizza-sitting-on-top-of-a-pizza-oven-2Tb7MhE3NWA",
+  "page": "https://unsplash.com/photos/a-close-up-of-a-fire-burning-in-a-brick-oven-4GNyMaoOV8c",
   "focus": 0.5
  }
 }
