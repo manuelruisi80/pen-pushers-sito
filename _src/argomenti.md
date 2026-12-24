@@ -1,23 +1,36 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
+- Scuole e istituti con mensa: come raggiungere chi gestisce cucine e attrezzature
+- Catene di negozi e franchising: come trovare l'ufficio tecnico che decide le manutenzioni
+- Eventi di settore locali: come scegliere quelli dove incontrare clienti B2B
 
 ## Siti web & SEO
+- Pagina "Come lavoriamo": come spiegare il processo di un intervento sul sito
+- Google Business Profile: come usare i post e le foto per un'azienda tecnica
+- Sito aziendale e privacy: cookie banner e informativa, cosa controllare (solo fonti ufficiali)
 
 ## Brand identity
+- Modulistica aziendale coordinata: rapportini, verbali e moduli con la stessa immagine
+- Presentazione dell'azienda su LinkedIn: copertina, foto e testi coerenti con il marchio
+- Fotografie dei mezzi e della sede: come renderle coerenti con l'immagine aziendale
 
 ## AI & automazioni
+- AI per preparare le email di risposta alle richieste di preventivo: cosa controllare
+- Archivio dei manuali tecnici consultabile con l'AI: come organizzarlo
+- Promemoria automatici per le revisioni dei mezzi e delle attrezzature aziendali
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
-- Pizzerie: come proporre assistenza su forni, impastatrici e banchi refrigerati
 - Fotovoltaico aziendale: come proporre pulizia e controlli periodici
 - Porte automatiche e cancelli: come acquisire contratti di manutenzione da aziende e condomini
+- Gelaterie e bar: come proporre la manutenzione prima della stagione estiva
+- Impianti idraulici per hotel: come proporre controlli e manutenzione programmata
 
 ## Crescita & vendite
-- Upselling per aziende di assistenza: cosa proporre durante l'intervento senza forzare
 - Garanzia e post-vendita: come trasformarli in contratti di assistenza
 - Contratto di manutenzione in scadenza: come proporre il rinnovo con un mese di anticipo
 - Visita commerciale dal cliente: come prepararla in 30 minuti
+- Preventivo rifiutato: come chiedere il motivo e cosa farne
 
 ## Guide pratiche
 - Come preparare un rapporto di sopralluogo che il cliente capisce
@@ -180,3 +193,5 @@
 - Sito aziendale e accessibilità: cosa controllare e chi è obbligato (solo fonti ufficiali) [fatto 2026-12-22]
 - Stand in fiera per una piccola azienda: cosa mettere in vista con poco spazio [fatto 2026-12-23]
 - Inserimento manuale dei dati: come trovare le operazioni da automatizzare per prime [fatto 2026-12-23]
+- Pizzerie: come proporre assistenza su forni, impastatrici e banchi refrigerati [fatto 2026-12-24]
+- Upselling per aziende di assistenza: cosa proporre durante l'intervento senza forzare [fatto 2026-12-24]
