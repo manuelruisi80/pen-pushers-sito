@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  assistenza-pizzerie-forni-impastatrici-banchi-refrigerati: 200 https://images.unsplash.com/photo-1710575341655-0062ead9f389?w=2000&q=85&fm=jpg image/jpeg
+OK assistenza-pizzerie-forni-impastatrici-banchi-refrigerati (1333, 2000)
+  upselling-aziende-assistenza-cosa-proporre-durante-intervento: 200 https://images.unsplash.com/photo-1778074762022-c33cc42f79ae?w=2000&q=85&fm=jpg image/jpeg
+OK upselling-aziende-assistenza-cosa-proporre-durante-intervento (2000, 1333)
+foto scaricate: 2, errori: 0
