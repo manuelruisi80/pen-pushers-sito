@@ -1,12 +1,10 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
-- Scuole e istituti con mensa: come raggiungere chi gestisce cucine e attrezzature
 - Catene di negozi e franchising: come trovare l'ufficio tecnico che decide le manutenzioni
 - Eventi di settore locali: come scegliere quelli dove incontrare clienti B2B
 
 ## Siti web & SEO
-- Pagina "Come lavoriamo": come spiegare il processo di un intervento sul sito
 - Google Business Profile: come usare i post e le foto per un'azienda tecnica
 - Sito aziendale e privacy: cookie banner e informativa, cosa controllare (solo fonti ufficiali)
 
@@ -195,3 +193,5 @@
 - Inserimento manuale dei dati: come trovare le operazioni da automatizzare per prime [fatto 2026-12-23]
 - Pizzerie: come proporre assistenza su forni, impastatrici e banchi refrigerati [fatto 2026-12-24]
 - Upselling per aziende di assistenza: cosa proporre durante l'intervento senza forzare [fatto 2026-12-24]
+- Scuole e istituti con mensa: come raggiungere chi gestisce cucine e attrezzature [fatto 2026-12-25]
+- Pagina "Come lavoriamo": come spiegare il processo di un intervento sul sito [fatto 2026-12-25]
