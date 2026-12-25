@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  pagina-come-lavoriamo-sito-spiegare-processo-intervento: 200 https://images.unsplash.com/photo-1758691736490-03d39c292d7a?w=2000&q=85&fm=jpg image/jpeg
+OK pagina-come-lavoriamo-sito-spiegare-processo-intervento (2000, 1125)
+  scuole-mense-scolastiche-chi-decide-cucine-attrezzature: 200 https://images.unsplash.com/photo-1675999656701-c141e77262c2?w=2000&q=85&fm=jpg image/jpeg
+OK scuole-mense-scolastiche-chi-decide-cucine-attrezzature (1333, 2000)
+foto scaricate: 2, errori: 0
