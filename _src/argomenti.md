@@ -15,11 +15,9 @@
 
 ## AI & automazioni
 - AI per preparare le email di risposta alle richieste di preventivo: cosa controllare
-- Archivio dei manuali tecnici consultabile con l'AI: come organizzarlo
 - Promemoria automatici per le revisioni dei mezzi e delle attrezzature aziendali
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
-- Fotovoltaico aziendale: come proporre pulizia e controlli periodici
 - Porte automatiche e cancelli: come acquisire contratti di manutenzione da aziende e condomini
 - Gelaterie e bar: come proporre la manutenzione prima della stagione estiva
 - Impianti idraulici per hotel: come proporre controlli e manutenzione programmata
@@ -195,3 +193,5 @@
 - Upselling per aziende di assistenza: cosa proporre durante l'intervento senza forzare [fatto 2026-12-24]
 - Scuole e istituti con mensa: come raggiungere chi gestisce cucine e attrezzature [fatto 2026-12-25]
 - Pagina "Come lavoriamo": come spiegare il processo di un intervento sul sito [fatto 2026-12-25]
+- Archivio dei manuali tecnici consultabile con l'AI: come organizzarlo [fatto 2026-12-26]
+- Fotovoltaico aziendale: come proporre pulizia e controlli periodici [fatto 2026-12-26]

@@ -6,6 +6,30 @@
  "language": "it",
  "items": [
   {
+   "id": "https://pen-pushers.com/insights/archivio-manuali-tecnici-consultabile-ai-come-organizzarlo.html",
+   "url": "https://pen-pushers.com/insights/archivio-manuali-tecnici-consultabile-ai-come-organizzarlo.html",
+   "title": "Archivio dei manuali tecnici consultabile con l'AI: come organizzarlo",
+   "summary": "Come organizzare i manuali tecnici dell'azienda per consultarli con l'AI: cartella unica, nomi dei file, versioni, OCR, scelta dello strumento e prove.",
+   "image": "https://pen-pushers.com/insights/img/covers/archivio-manuali-tecnici-consultabile-ai-come-organizzarlo.jpg",
+   "date_published": "2026-12-26",
+   "tags": [
+    "AI & automazioni"
+   ],
+   "_mins": 6
+  },
+  {
+   "id": "https://pen-pushers.com/insights/fotovoltaico-aziendale-proporre-pulizia-controlli-periodici.html",
+   "url": "https://pen-pushers.com/insights/fotovoltaico-aziendale-proporre-pulizia-controlli-periodici.html",
+   "title": "Fotovoltaico aziendale: come proporre pulizia e controlli periodici ai clienti",
+   "summary": "Come proporre pulizia e controlli periodici degli impianti fotovoltaici aziendali: a chi, con quale pacchetto, quali documenti e cosa dice il GSE.",
+   "image": "https://pen-pushers.com/insights/img/covers/fotovoltaico-aziendale-proporre-pulizia-controlli-periodici.jpg",
+   "date_published": "2026-12-26",
+   "tags": [
+    "Settori · Impiantisti elettrici"
+   ],
+   "_mins": 6
+  },
+  {
    "id": "https://pen-pushers.com/insights/pagina-come-lavoriamo-sito-spiegare-processo-intervento.html",
    "url": "https://pen-pushers.com/insights/pagina-come-lavoriamo-sito-spiegare-processo-intervento.html",
    "title": "Pagina \"Come lavoriamo\": come spiegare sul sito il processo di un intervento",
@@ -216,30 +240,6 @@
    "summary": "Clienti che pagano in ritardo: come calcolare quanto ti costano, quali domande farti e come decidere se continuare, cambiare condizioni o fermarti.",
    "image": "https://pen-pushers.com/insights/img/covers/clienti-che-pagano-in-ritardo-continuare-o-fermarsi.jpg",
    "date_published": "2026-12-17",
-   "tags": [
-    "Crescita & vendite"
-   ],
-   "_mins": 5
-  },
-  {
-   "id": "https://pen-pushers.com/insights/condizioni-generali-di-vendita-come-scriverle-chiare.html",
-   "url": "https://pen-pushers.com/insights/condizioni-generali-di-vendita-come-scriverle-chiare.html",
-   "title": "Condizioni generali di vendita: come scriverle in modo chiaro (con il tuo legale)",
-   "summary": "Come preparare condizioni generali di vendita che il cliente capisce: cosa inserire, quali clausole vanno approvate a parte e cosa chiedere al legale.",
-   "image": "https://pen-pushers.com/insights/img/covers/condizioni-generali-di-vendita-come-scriverle-chiare.jpg",
-   "date_published": "2026-12-16",
-   "tags": [
-    "Guide pratiche"
-   ],
-   "_mins": 6
-  },
-  {
-   "id": "https://pen-pushers.com/insights/contratto-manutenzione-insieme-installazione-come-proporlo.html",
-   "url": "https://pen-pushers.com/insights/contratto-manutenzione-insieme-installazione-come-proporlo.html",
-   "title": "Contratto di manutenzione insieme all'installazione: come proporlo",
-   "summary": "Come proporre il contratto di manutenzione già nel preventivo di installazione: quando parlarne, cosa includere, come spiegarlo senza forzare il cliente.",
-   "image": "https://pen-pushers.com/insights/img/covers/contratto-manutenzione-insieme-installazione-come-proporlo.jpg",
-   "date_published": "2026-12-16",
    "tags": [
     "Crescita & vendite"
    ],
