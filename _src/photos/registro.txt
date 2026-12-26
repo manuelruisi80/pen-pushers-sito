@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  archivio-manuali-tecnici-consultabile-ai-come-organizzarlo: 200 https://images.unsplash.com/photo-1769152683420-f4eff91cb30b?w=2000&q=85&fm=jpg image/jpeg
+OK archivio-manuali-tecnici-consultabile-ai-come-organizzarlo (2000, 1125)
+  fotovoltaico-aziendale-proporre-pulizia-controlli-periodici: 200 https://images.unsplash.com/photo-1719848576338-9516ba7ccd8b?w=2000&q=85&fm=jpg image/jpeg
+OK fotovoltaico-aziendale-proporre-pulizia-controlli-periodici (2000, 1333)
+foto scaricate: 2, errori: 0
