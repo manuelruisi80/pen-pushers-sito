@@ -1,3 +1,1 @@
-  catene-negozi-franchising-ufficio-tecnico-manutenzioni: 200 https://images.unsplash.com/photo-1777356363419-1f38e0f05700?w=2000&q=85&fm=jpg image/jpeg
-OK catene-negozi-franchising-ufficio-tecnico-manutenzioni (1333, 2000)
-foto scaricate: 1, errori: 0
+foto scaricate: 0, errori: 0
