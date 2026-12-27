@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  catene-negozi-franchising-ufficio-tecnico-manutenzioni: 200 https://images.unsplash.com/photo-1761333477936-56fbc7851c65?w=2000&q=85&fm=jpg image/jpeg
+OK catene-negozi-franchising-ufficio-tecnico-manutenzioni (2000, 1333)
+  google-business-profile-post-foto-azienda-tecnica: 200 https://images.unsplash.com/photo-1615774925655-a0e97fc85c14?w=2000&q=85&fm=jpg image/jpeg
+OK google-business-profile-post-foto-azienda-tecnica (1500, 2000)
+foto scaricate: 2, errori: 0
