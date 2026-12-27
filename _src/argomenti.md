@@ -1,11 +1,9 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
-- Catene di negozi e franchising: come trovare l'ufficio tecnico che decide le manutenzioni
 - Eventi di settore locali: come scegliere quelli dove incontrare clienti B2B
 
 ## Siti web & SEO
-- Google Business Profile: come usare i post e le foto per un'azienda tecnica
 - Sito aziendale e privacy: cookie banner e informativa, cosa controllare (solo fonti ufficiali)
 
 ## Brand identity
@@ -195,3 +193,5 @@
 - Pagina "Come lavoriamo": come spiegare il processo di un intervento sul sito [fatto 2026-12-25]
 - Archivio dei manuali tecnici consultabile con l'AI: come organizzarlo [fatto 2026-12-26]
 - Fotovoltaico aziendale: come proporre pulizia e controlli periodici [fatto 2026-12-26]
+- Catene di negozi e franchising: come trovare l'ufficio tecnico che decide le manutenzioni [fatto 2026-12-27]
+- Google Business Profile: come usare i post e le foto per un'azienda tecnica [fatto 2026-12-27]
