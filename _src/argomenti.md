@@ -7,8 +7,6 @@
 - Sito aziendale e privacy: cookie banner e informativa, cosa controllare (solo fonti ufficiali)
 
 ## Brand identity
-- Modulistica aziendale coordinata: rapportini, verbali e moduli con la stessa immagine
-- Presentazione dell'azienda su LinkedIn: copertina, foto e testi coerenti con il marchio
 - Fotografie dei mezzi e della sede: come renderle coerenti con l'immagine aziendale
 
 ## AI & automazioni
@@ -21,7 +19,6 @@
 - Impianti idraulici per hotel: come proporre controlli e manutenzione programmata
 
 ## Crescita & vendite
-- Garanzia e post-vendita: come trasformarli in contratti di assistenza
 - Contratto di manutenzione in scadenza: come proporre il rinnovo con un mese di anticipo
 - Visita commerciale dal cliente: come prepararla in 30 minuti
 - Preventivo rifiutato: come chiedere il motivo e cosa farne
@@ -195,3 +192,6 @@
 - Fotovoltaico aziendale: come proporre pulizia e controlli periodici [fatto 2026-12-26]
 - Catene di negozi e franchising: come trovare l'ufficio tecnico che decide le manutenzioni [fatto 2026-12-27]
 - Google Business Profile: come usare i post e le foto per un'azienda tecnica [fatto 2026-12-27]
+- Modulistica aziendale coordinata: rapportini, verbali e moduli con la stessa immagine [scartato 2026-12-28: già trattato il 2026-12-08]
+- Presentazione dell'azienda su LinkedIn: copertina, foto e testi coerenti con il marchio [fatto 2026-12-28]
+- Garanzia e post-vendita: come trasformarli in contratti di assistenza [fatto 2026-12-28]
