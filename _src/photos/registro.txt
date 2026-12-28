@@ -1,5 +1,1 @@
-  fine-garanzia-post-vendita-contratto-assistenza: 200 https://images.unsplash.com/photo-1560846389-8c7e1d88eca8?w=2000&q=85&fm=jpg image/jpeg
-OK fine-garanzia-post-vendita-contratto-assistenza (2000, 1328)
-  pagina-linkedin-aziendale-copertina-logo-testi-coerenti-marchio: 200 https://images.unsplash.com/photo-1758598304540-1ac6fd7d477b?w=2000&q=85&fm=jpg image/jpeg
-OK pagina-linkedin-aziendale-copertina-logo-testi-coerenti-marchio (2000, 1125)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
