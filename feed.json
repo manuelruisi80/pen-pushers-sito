@@ -6,6 +6,30 @@
  "language": "it",
  "items": [
   {
+   "id": "https://pen-pushers.com/insights/sito-aziendale-cookie-banner-informativa-privacy-cosa-controllare.html",
+   "url": "https://pen-pushers.com/insights/sito-aziendale-cookie-banner-informativa-privacy-cosa-controllare.html",
+   "title": "Cookie banner e informativa privacy del sito aziendale: cosa controllare",
+   "summary": "Banner, X che vale come rifiuto, cookie tecnici e analitici, informativa: un controllo in 6 passi sul sito aziendale, secondo le Linee guida del Garante.",
+   "image": "https://pen-pushers.com/insights/img/covers/sito-aziendale-cookie-banner-informativa-privacy-cosa-controllare.jpg",
+   "date_published": "2026-12-29",
+   "tags": [
+    "Siti web & SEO"
+   ],
+   "_mins": 5
+  },
+  {
+   "id": "https://pen-pushers.com/insights/eventi-settore-locali-come-scegliere-incontrare-clienti-b2b.html",
+   "url": "https://pen-pushers.com/insights/eventi-settore-locali-come-scegliere-incontrare-clienti-b2b.html",
+   "title": "Eventi di settore locali: come scegliere quelli dove incontri davvero clienti B2B",
+   "summary": "Cene, convegni, incontri B2B e fiere regionali: un metodo in 5 passi per scegliere gli eventi locali dove un'azienda tecnica incontra clienti veri.",
+   "image": "https://pen-pushers.com/insights/img/covers/eventi-settore-locali-come-scegliere-incontrare-clienti-b2b.jpg",
+   "date_published": "2026-12-29",
+   "tags": [
+    "Lead generation B2B"
+   ],
+   "_mins": 6
+  },
+  {
    "id": "https://pen-pushers.com/insights/fine-garanzia-post-vendita-contratto-assistenza.html",
    "url": "https://pen-pushers.com/insights/fine-garanzia-post-vendita-contratto-assistenza.html",
    "title": "Fine della garanzia: come trasformare il post-vendita in un contratto di assistenza",
@@ -220,30 +244,6 @@
     "Lead generation B2B"
    ],
    "_mins": 6
-  },
-  {
-   "id": "https://pen-pushers.com/insights/slogan-aziendale-azienda-tecnica-come-scriverlo.html",
-   "url": "https://pen-pushers.com/insights/slogan-aziendale-azienda-tecnica-come-scriverlo.html",
-   "title": "Slogan aziendale: serve a un'azienda tecnica? Come scriverne uno utile",
-   "summary": "Slogan aziendale per un'azienda tecnica: quando serve, gli errori comuni, un metodo in 5 passi con esempi e cosa sapere se vuoi registrarlo come marchio.",
-   "image": "https://pen-pushers.com/insights/img/covers/slogan-aziendale-azienda-tecnica-come-scriverlo.jpg",
-   "date_published": "2026-12-19",
-   "tags": [
-    "Brand identity"
-   ],
-   "_mins": 5
-  },
-  {
-   "id": "https://pen-pushers.com/insights/regole-uso-ai-dipendenti-pagina-interna-pmi.html",
-   "url": "https://pen-pushers.com/insights/regole-uso-ai-dipendenti-pagina-interna-pmi.html",
-   "title": "Regole interne sull'uso dell'AI: la pagina da dare ai dipendenti",
-   "summary": "Come scrivere una pagina di regole sull'AI per i dipendenti di una PMI: strumenti ammessi, dati vietati, controlli, formazione e cosa dice la legge.",
-   "image": "https://pen-pushers.com/insights/img/covers/regole-uso-ai-dipendenti-pagina-interna-pmi.jpg",
-   "date_published": "2026-12-19",
-   "tags": [
-    "AI & automazioni"
-   ],
-   "_mins": 5
   }
  ]
 }

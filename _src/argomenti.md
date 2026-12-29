@@ -1,10 +1,8 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
-- Eventi di settore locali: come scegliere quelli dove incontrare clienti B2B
 
 ## Siti web & SEO
-- Sito aziendale e privacy: cookie banner e informativa, cosa controllare (solo fonti ufficiali)
 
 ## Brand identity
 - Fotografie dei mezzi e della sede: come renderle coerenti con l'immagine aziendale
@@ -195,3 +193,5 @@
 - Modulistica aziendale coordinata: rapportini, verbali e moduli con la stessa immagine [scartato 2026-12-28: già trattato il 2026-12-08]
 - Presentazione dell'azienda su LinkedIn: copertina, foto e testi coerenti con il marchio [fatto 2026-12-28]
 - Garanzia e post-vendita: come trasformarli in contratti di assistenza [fatto 2026-12-28]
+- Eventi di settore locali: come scegliere quelli dove incontrare clienti B2B [fatto 2026-12-29]
+- Sito aziendale e privacy: cookie banner e informativa, cosa controllare (solo fonti ufficiali) [fatto 2026-12-29]
