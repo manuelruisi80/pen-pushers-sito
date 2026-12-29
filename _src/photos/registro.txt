@@ -1,5 +1,1 @@
-  eventi-settore-locali-come-scegliere-incontrare-clienti-b2b: 200 https://images.unsplash.com/photo-1775163560631-6ff15eb2fa1f?w=2000&q=85&fm=jpg image/jpeg
-OK eventi-settore-locali-come-scegliere-incontrare-clienti-b2b (2000, 1333)
-  sito-aziendale-cookie-banner-informativa-privacy-cosa-controllare: 200 https://images.unsplash.com/photo-1635405038683-39ac9c4c70c7?w=2000&q=85&fm=jpg image/jpeg
-OK sito-aziendale-cookie-banner-informativa-privacy-cosa-controllare (2000, 1335)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
