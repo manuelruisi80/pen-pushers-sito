@@ -5,10 +5,8 @@
 ## Siti web & SEO
 
 ## Brand identity
-- Fotografie dei mezzi e della sede: come renderle coerenti con l'immagine aziendale
 
 ## AI & automazioni
-- AI per preparare le email di risposta alle richieste di preventivo: cosa controllare
 - Promemoria automatici per le revisioni dei mezzi e delle attrezzature aziendali
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
@@ -195,3 +193,5 @@
 - Garanzia e post-vendita: come trasformarli in contratti di assistenza [fatto 2026-12-28]
 - Eventi di settore locali: come scegliere quelli dove incontrare clienti B2B [fatto 2026-12-29]
 - Sito aziendale e privacy: cookie banner e informativa, cosa controllare (solo fonti ufficiali) [fatto 2026-12-29]
+- Fotografie dei mezzi e della sede: come renderle coerenti con l'immagine aziendale [fatto 2026-12-30]
+- AI per preparare le email di risposta alle richieste di preventivo: cosa controllare [fatto 2026-12-30]
