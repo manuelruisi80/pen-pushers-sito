@@ -1,5 +1,1 @@
-  ai-email-risposta-richieste-preventivo-cosa-controllare: 200 https://images.unsplash.com/photo-1728836883112-65f57b5f6d52?w=2000&q=85&fm=jpg image/jpeg
-OK ai-email-risposta-richieste-preventivo-cosa-controllare (2000, 1373)
-  foto-mezzi-sede-aziendale-coerenti-immagine-coordinata: 200 https://images.unsplash.com/photo-1472143684393-8b081cb2e899?w=2000&q=85&fm=jpg image/jpeg
-OK foto-mezzi-sede-aziendale-coerenti-immagine-coordinata (2000, 1125)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
