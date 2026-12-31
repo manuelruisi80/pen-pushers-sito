@@ -1,25 +1,38 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
+- Studi di amministrazione condominiale: come costruire una lista per zona
+- Aziende di logistica e magazzini: chi decide su portoni, impianti e manutenzioni
+- Lista di hotel in apertura stagionale: quando contattarli e cosa proporre
 
 ## Siti web & SEO
+- Pagina "manutenzione programmata" sul sito: cosa scrivere per ricevere richieste
+- Google Business Profile per aziende senza negozio: area servita e indirizzo nascosto
 
 ## Brand identity
+- Rapporto di intervento con il marchio aziendale: cosa deve contenere
+- Adesivi di manutenzione sugli impianti: come usarli per farsi richiamare
 
 ## AI & automazioni
+- Registro di manutenzione digitale: come tenerlo aggiornato dal telefono del tecnico
+- AI per preparare il resoconto annuale di un contratto di manutenzione
 - Promemoria automatici per le revisioni dei mezzi e delle attrezzature aziendali
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
-- Porte automatiche e cancelli: come acquisire contratti di manutenzione da aziende e condomini
+- Ascensoristi e montacarichi: come farsi conoscere dagli amministratori di condominio
+- Cucine professionali nelle mense aziendali: chi decide e come proporsi
+- Lavanderie self-service: come proporre assistenza su lavatrici ed essiccatoi professionali
 - Gelaterie e bar: come proporre la manutenzione prima della stagione estiva
 - Impianti idraulici per hotel: come proporre controlli e manutenzione programmata
 
 ## Crescita & vendite
-- Contratto di manutenzione in scadenza: come proporre il rinnovo con un mese di anticipo
+- Canone di manutenzione: come presentare un aumento al rinnovo
+- Clienti persi: come richiamarli dopo sei mesi senza sembrare insistenti
 - Visita commerciale dal cliente: come prepararla in 30 minuti
 - Preventivo rifiutato: come chiedere il motivo e cosa farne
 
 ## Guide pratiche
+- Come scrivere un contratto di manutenzione chiaro in una pagina
 - Come preparare un rapporto di sopralluogo che il cliente capisce
 - Checklist: 10 cose da controllare nella presenza online della tua azienda
 - Come scrivere la pagina "Chi siamo" di un'azienda tecnica
@@ -195,3 +208,5 @@
 - Sito aziendale e privacy: cookie banner e informativa, cosa controllare (solo fonti ufficiali) [fatto 2026-12-29]
 - Fotografie dei mezzi e della sede: come renderle coerenti con l'immagine aziendale [fatto 2026-12-30]
 - AI per preparare le email di risposta alle richieste di preventivo: cosa controllare [fatto 2026-12-30]
+- Contratto di manutenzione in scadenza: come proporre il rinnovo con un mese di anticipo [fatto 2026-12-31]
+- Porte automatiche e cancelli: come acquisire contratti di manutenzione da aziende e condomini [fatto 2026-12-31]
