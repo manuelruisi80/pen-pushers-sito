@@ -1,5 +1,1 @@
-  contratto-manutenzione-in-scadenza-proporre-rinnovo-un-mese-prima: 200 https://images.unsplash.com/photo-1758518730327-98070967caab?w=2000&q=85&fm=jpg image/jpeg
-OK contratto-manutenzione-in-scadenza-proporre-rinnovo-un-mese-prima (2000, 1125)
-  porte-automatiche-cancelli-contratti-manutenzione-aziende-condomini: 200 https://images.unsplash.com/photo-1782146524134-810193a286cd?w=2000&q=85&fm=jpg image/jpeg
-OK porte-automatiche-cancelli-contratti-manutenzione-aziende-condomini (2000, 1333)
-foto scaricate: 2, errori: 0
+foto scaricate: 0, errori: 0
