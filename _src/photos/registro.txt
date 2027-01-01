@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  amministratori-condominio-lista-per-zona-come-costruirla: 200 https://images.unsplash.com/photo-1790512917529-88190127f6f0?w=2000&q=85&fm=jpg image/jpeg
+OK amministratori-condominio-lista-per-zona-come-costruirla (1333, 2000)
+  pagina-manutenzione-programmata-sito-cosa-scrivere-richieste: 200 https://images.unsplash.com/photo-1650551182956-47efa0f90b64?w=2000&q=85&fm=jpg image/jpeg
+OK pagina-manutenzione-programmata-sito-cosa-scrivere-richieste (1330, 2000)
+foto scaricate: 2, errori: 0
