@@ -1,12 +1,10 @@
 # Argomenti da scrivere (si parte dall'alto; quando un tema è usato si sposta in fondo con [fatto AAAA-MM-GG])
 
 ## Lead generation B2B
-- Studi di amministrazione condominiale: come costruire una lista per zona
 - Aziende di logistica e magazzini: chi decide su portoni, impianti e manutenzioni
 - Lista di hotel in apertura stagionale: quando contattarli e cosa proporre
 
 ## Siti web & SEO
-- Pagina "manutenzione programmata" sul sito: cosa scrivere per ricevere richieste
 - Google Business Profile per aziende senza negozio: area servita e indirizzo nascosto
 
 ## Brand identity
@@ -210,3 +208,5 @@
 - AI per preparare le email di risposta alle richieste di preventivo: cosa controllare [fatto 2026-12-30]
 - Contratto di manutenzione in scadenza: come proporre il rinnovo con un mese di anticipo [fatto 2026-12-31]
 - Porte automatiche e cancelli: come acquisire contratti di manutenzione da aziende e condomini [fatto 2026-12-31]
+- Studi di amministrazione condominiale: come costruire una lista per zona [fatto 2027-01-01]
+- Pagina "manutenzione programmata" sul sito: cosa scrivere per ricevere richieste [fatto 2027-01-01]
