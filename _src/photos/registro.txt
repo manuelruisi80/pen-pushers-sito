@@ -1,1 +1,5 @@
-foto scaricate: 0, errori: 0
+  adesivi-manutenzione-impianti-farsi-richiamare: 200 https://images.unsplash.com/photo-1792799881226-e841c0f9c125?w=2000&q=85&fm=jpg image/jpeg
+OK adesivi-manutenzione-impianti-farsi-richiamare (2000, 1333)
+  ai-resoconto-annuale-contratto-manutenzione: 200 https://images.unsplash.com/photo-1758519289022-5f9dea0d8cdc?w=2000&q=85&fm=jpg image/jpeg
+OK ai-resoconto-annuale-contratto-manutenzione (2000, 1125)
+foto scaricate: 2, errori: 0
