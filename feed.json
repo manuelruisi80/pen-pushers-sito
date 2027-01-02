@@ -6,6 +6,30 @@
  "language": "it",
  "items": [
   {
+   "id": "https://pen-pushers.com/insights/ai-resoconto-annuale-contratto-manutenzione.html",
+   "url": "https://pen-pushers.com/insights/ai-resoconto-annuale-contratto-manutenzione.html",
+   "title": "AI per il resoconto annuale del contratto di manutenzione: come prepararlo",
+   "summary": "Come usare l'AI per preparare il resoconto annuale di un contratto di manutenzione: dati da raccogliere, modello in 5 parti, istruzioni e controlli.",
+   "image": "https://pen-pushers.com/insights/img/covers/ai-resoconto-annuale-contratto-manutenzione.jpg",
+   "date_published": "2027-01-02",
+   "tags": [
+    "AI & automazioni"
+   ],
+   "_mins": 6
+  },
+  {
+   "id": "https://pen-pushers.com/insights/adesivi-manutenzione-impianti-farsi-richiamare.html",
+   "url": "https://pen-pushers.com/insights/adesivi-manutenzione-impianti-farsi-richiamare.html",
+   "title": "Adesivi di manutenzione sugli impianti: come usarli per farti richiamare",
+   "summary": "Cosa scrivere sull'adesivo di manutenzione, quale materiale scegliere, dove attaccarlo e come usare la data del prossimo controllo per farti richiamare.",
+   "image": "https://pen-pushers.com/insights/img/covers/adesivi-manutenzione-impianti-farsi-richiamare.jpg",
+   "date_published": "2027-01-02",
+   "tags": [
+    "Brand identity"
+   ],
+   "_mins": 6
+  },
+  {
    "id": "https://pen-pushers.com/insights/pagina-manutenzione-programmata-sito-cosa-scrivere-richieste.html",
    "url": "https://pen-pushers.com/insights/pagina-manutenzione-programmata-sito-cosa-scrivere-richieste.html",
    "title": "Pagina «manutenzione programmata» sul sito: cosa scrivere per ricevere richieste",
@@ -220,30 +244,6 @@
     "Settori · Ho.Re.Ca. tecnico"
    ],
    "_mins": 6
-  },
-  {
-   "id": "https://pen-pushers.com/insights/inserimento-manuale-dati-quali-operazioni-automatizzare-prima.html",
-   "url": "https://pen-pushers.com/insights/inserimento-manuale-dati-quali-operazioni-automatizzare-prima.html",
-   "title": "Inserimento manuale dei dati: quali operazioni automatizzare per prime",
-   "summary": "Metodo semplice per una PMI tecnica: una settimana di osservazione, un punteggio a quattro domande e i dati già digitali da cui partire ad automatizzare.",
-   "image": "https://pen-pushers.com/insights/img/covers/inserimento-manuale-dati-quali-operazioni-automatizzare-prima.jpg",
-   "date_published": "2026-12-23",
-   "tags": [
-    "AI & automazioni"
-   ],
-   "_mins": 5
-  },
-  {
-   "id": "https://pen-pushers.com/insights/stand-fiera-piccola-azienda-cosa-mettere-in-vista.html",
-   "url": "https://pen-pushers.com/insights/stand-fiera-piccola-azienda-cosa-mettere-in-vista.html",
-   "title": "Stand in fiera per una piccola azienda: cosa mettere in vista con pochi metri",
-   "summary": "Come progettare uno stand piccolo per un'azienda tecnica: la frase giusta, tre servizi, le altezze, un oggetto vero e le regole del regolamento tecnico.",
-   "image": "https://pen-pushers.com/insights/img/covers/stand-fiera-piccola-azienda-cosa-mettere-in-vista.jpg",
-   "date_published": "2026-12-23",
-   "tags": [
-    "Brand identity"
-   ],
-   "_mins": 5
   }
  ]
 }

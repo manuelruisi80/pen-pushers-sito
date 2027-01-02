@@ -8,12 +8,11 @@
 - Google Business Profile per aziende senza negozio: area servita e indirizzo nascosto
 
 ## Brand identity
-- Rapporto di intervento con il marchio aziendale: cosa deve contenere
-- Adesivi di manutenzione sugli impianti: come usarli per farsi richiamare
+- Biglietto di auguri e comunicazioni di fine anno ai clienti: come farle coerenti con il marchio
+- Presentazione aziendale in PDF per i nuovi clienti: struttura e immagine in 8 pagine
+- Icone dei servizi per sito e preventivi: quando servono e come farle coerenti
 
 ## AI & automazioni
-- Registro di manutenzione digitale: come tenerlo aggiornato dal telefono del tecnico
-- AI per preparare il resoconto annuale di un contratto di manutenzione
 - Promemoria automatici per le revisioni dei mezzi e delle attrezzature aziendali
 
 ## Settori · Ho.Re.Ca. tecnico e PMI tecniche
@@ -210,3 +209,7 @@
 - Porte automatiche e cancelli: come acquisire contratti di manutenzione da aziende e condomini [fatto 2026-12-31]
 - Studi di amministrazione condominiale: come costruire una lista per zona [fatto 2027-01-01]
 - Pagina "manutenzione programmata" sul sito: cosa scrivere per ricevere richieste [fatto 2027-01-01]
+- Rapporto di intervento con il marchio aziendale: cosa deve contenere [scartato 2027-01-02: già trattato il 2026-12-08]
+- Registro di manutenzione digitale: come tenerlo aggiornato dal telefono del tecnico [scartato 2027-01-02: già trattato il 2026-10-26]
+- Adesivi di manutenzione sugli impianti: come usarli per farsi richiamare [fatto 2027-01-02]
+- AI per preparare il resoconto annuale di un contratto di manutenzione [fatto 2027-01-02]
